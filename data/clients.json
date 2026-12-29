@@ -1,0 +1,5561 @@
+{
+ "generated_at": "2026-12-29T21:42:33+00:00",
+ "stats": {
+  "clients": 13,
+  "linkedin": 10,
+  "linkedin_in_country": 7,
+  "instagram": 3,
+  "twitter": 3,
+  "facebook": 0,
+  "unmatched": 3
+ },
+ "clients": [
+  {
+   "id": 1,
+   "name": "Budu Koomson",
+   "email": "budukoomson@gmail.com",
+   "city": "East Legon - Accra",
+   "country": "GH",
+   "country_name": "Ghana",
+   "flag": "🇬🇭",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Budu Koomson",
+      "location": "Ghana",
+      "experience": "Nexus consulting, +1 more",
+      "education": "",
+      "url": "https://gh.linkedin.com/in/budu-koomson-98b73767",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "CERTIFIED STRATEGIST--",
+       "about": "",
+       "followers": 143,
+       "connections": 140,
+       "verified": false,
+       "location": "Ghana",
+       "industry": "",
+       "experience": [
+        {
+         "position": "CEO/CHAIRMAN",
+         "company": "Nexus consulting",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Nexus+consulting",
+         "start": "Jul 2014",
+         "end": "Present",
+         "type": "",
+         "location": "73 BOUNDARY ROAD, EAST LEGON, ACCRA",
+         "duration": "12 yrs 6 mos"
+        },
+        {
+         "position": "GROUP CHIEF OPERATIONS OFICER",
+         "company": "UT Holdings Limited",
+         "company_url": "https://www.linkedin.com/company/ut-holdings/",
+         "start": "Dec 2008",
+         "end": "Jun 2014",
+         "type": "",
+         "location": "",
+         "duration": "5 yrs 7 mos"
+        }
+       ],
+       "education": [],
+       "skills": [
+        "Business Strategy",
+        "Strategy",
+        "Strategic Planning",
+        "Change Management",
+        "Customer Service",
+        "Management Consulting",
+        "Leadership",
+        "Business Planning",
+        "Management",
+        "Risk Management",
+        "Microsoft Excel",
+        "PowerPoint",
+        "Microsoft Word",
+        "Microsoft Office",
+        "Negotiation",
+        "Research",
+        "Project Management",
+        "Windows",
+        "Public Speaking",
+        "Analysis",
+        "Project Planning"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Budu Koomson",
+      "location": "Ghana",
+      "experience": "Nexus Consulting Ltd. Gh",
+      "education": "",
+      "url": "https://gh.linkedin.com/in/budu-koomson-9bbb82b5",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "CEO at Nexus Consulting Ltd. Gh",
+       "about": "",
+       "followers": 172,
+       "connections": 172,
+       "verified": false,
+       "location": "Ghana",
+       "industry": "Business Consulting and Services",
+       "experience": [
+        {
+         "position": "CEO",
+         "company": "Nexus Consulting Ltd. Gh",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Nexus+Consulting+Ltd%2E+Gh",
+         "start": "",
+         "end": "",
+         "type": "",
+         "location": "",
+         "duration": ""
+        }
+       ],
+       "education": [],
+       "skills": [
+        "Project Management",
+        "Business Development",
+        "New Business Development",
+        "Marketing Strategy",
+        "Marketing",
+        "Management Consulting",
+        "Business Planning",
+        "Strategic Planning",
+        "Leadership",
+        "Management",
+        "Start-ups",
+        "Business Strategy",
+        "Entrepreneurship",
+        "Change Management",
+        "Negotiation",
+        "PowerPoint",
+        "Team Building",
+        "Customer Service",
+        "Microsoft Office"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Budu Koomson",
+      "location": "Ghana",
+      "experience": "UT Holdings Ltd",
+      "education": "",
+      "url": "https://gh.linkedin.com/in/budu-koomson-01753a35",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Chief Operations Officer bei UT Holdings Ltd",
+       "about": "",
+       "followers": 2,
+       "connections": 1,
+       "verified": false,
+       "location": "Ghana",
+       "industry": "Financial Services",
+       "experience": [
+        {
+         "position": "Chief Operations Officer",
+         "company": "UT Holdings Ltd",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=UT+Holdings+Ltd",
+         "start": "",
+         "end": "",
+         "type": "",
+         "location": "",
+         "duration": ""
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Budu Koomson Jnr.",
+      "location": "Düsseldorf",
+      "experience": "JCM Global, +7 more",
+      "education": "1 total",
+      "url": "https://de.linkedin.com/in/budu-koomson-jnr-2374596a",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "JCM Global ",
+       "about": "",
+       "followers": 866,
+       "connections": 868,
+       "verified": false,
+       "location": "Düsseldorf, North Rhine-Westphalia, Germany",
+       "industry": "Truck Transportation",
+       "experience": [
+        {
+         "position": "Sales Support Team Lead EMEA",
+         "company": "JCM Global",
+         "company_url": "https://www.linkedin.com/company/jcm-global/",
+         "start": "Mar 2026",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Düsseldorf, North Rhine-Westphalia, Germany",
+         "duration": "10 mos"
+        },
+        {
+         "position": "Deputy Team Lead Sales Department EMEA",
+         "company": "JCM Global",
+         "company_url": "https://www.linkedin.com/company/jcm-global/",
+         "start": "Jan 2023",
+         "end": "Mar 2026",
+         "type": "Full-time",
+         "location": "Düsseldorf, North Rhine-Westphalia, Germany",
+         "duration": "3 yrs 3 mos"
+        },
+        {
+         "position": "Customer Support Specialist",
+         "company": "Atlas Copco",
+         "company_url": "https://www.linkedin.com/company/atlas-copco/",
+         "start": "Jun 2021",
+         "end": "Dec 2022",
+         "type": "Full-time",
+         "location": "Düsseldorf, North Rhine-Westphalia, Germany",
+         "duration": "1 yr 7 mos"
+        },
+        {
+         "position": "Customer Service Specialist",
+         "company": "Zoro Tools Europe GmbH",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Zoro+Tools+Europe+GmbH",
+         "start": "Jun 2020",
+         "end": "Jan 2021",
+         "type": "Full-time",
+         "location": "Düsseldorf, North Rhine-Westphalia, Germany",
+         "duration": "8 mos"
+        },
+        {
+         "position": "Head Of Postal Department",
+         "company": "IVS Europe GmbH",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=IVS+Europe+GmbH",
+         "start": "Jan 2018",
+         "end": "May 2020",
+         "type": "Full-time",
+         "location": "Munich, Bavaria, Germany",
+         "duration": "2 yrs 5 mos"
+        },
+        {
+         "position": "Analyst",
+         "company": "Consline AG",
+         "company_url": "https://www.linkedin.com/company/consline/",
+         "start": "Jan 2017",
+         "end": "Nov 2017",
+         "type": "Part-time",
+         "location": "Munich, Bavaria, Germany",
+         "duration": "11 mos"
+        },
+        {
+         "position": "Loans Officer",
+         "company": "Nexus Consulting Ltd.",
+         "company_url": "",
+         "start": "Jan 2016",
+         "end": "May 2016",
+         "type": "",
+         "location": "Ghana, Accra",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Student Council President",
+         "company": "European University",
+         "company_url": "https://www.linkedin.com/school/eu-business-school/",
+         "start": "Oct 2014",
+         "end": "Sep 2015",
+         "type": "",
+         "location": "",
+         "duration": "1 yr"
+        },
+        {
+         "position": "Intern",
+         "company": "UT Properties Limited",
+         "company_url": "https://www.linkedin.com/company/ut-properties-limited/",
+         "start": "Jul 2014",
+         "end": "Aug 2014",
+         "type": "",
+         "location": "",
+         "duration": "2 mos"
+        },
+        {
+         "position": "Intern",
+         "company": "UT Properties Limited",
+         "company_url": "https://www.linkedin.com/company/ut-properties-limited/",
+         "start": "Jul 2013",
+         "end": "Aug 2013",
+         "type": "",
+         "location": "",
+         "duration": "2 mos"
+        },
+        {
+         "position": "Intern",
+         "company": "UT Properties Limited",
+         "company_url": "",
+         "start": "Jul 2012",
+         "end": "Aug 2012",
+         "type": "",
+         "location": "ghana",
+         "duration": "2 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "European Business College Munich",
+         "degree": "Bachelor of Business Administration (B.B.A.)",
+         "field": "Business Administration and Management, General",
+         "start": "2012",
+         "end": "2017"
+        }
+       ],
+       "skills": [
+        "Sales Operations",
+        "Account Management",
+        "Sales Management",
+        "Analytics",
+        "Accounting Standards",
+        "Customer Relationship Management (CRM)",
+        "Pop Culture",
+        "Online Search",
+        "Search Engines",
+        "Communication Training",
+        "Attention to Detail",
+        "Apple Products",
+        "SAP ERP",
+        "Customer Support",
+        "German",
+        "Business-to-Business (B2B)",
+        "QAD",
+        "Search Engine Optimization (SEO)",
+        "Analytical Skills",
+        "Retail",
+        "Real Estate",
+        "Management",
+        "Microsoft Office",
+        "Teamwork",
+        "Microsoft Excel",
+        "Leadership",
+        "Budgets",
+        "Microsoft Word",
+        "PowerPoint",
+        "Sales",
+        "Outlook",
+        "Financial Analysis",
+        "Business Strategy",
+        "Customer Service",
+        "New Business Development",
+        "Public Speaking",
+        "Research",
+        "English",
+        "Economics",
+        "Microsoft PowerPoint"
+       ],
+       "certifications": [],
+       "languages": [
+        {
+         "name": "English",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "German",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     },
+     {
+      "name": "Budu Koomson Koomson",
+      "location": "Egypt",
+      "experience": "",
+      "education": "",
+      "url": "https://eg.linkedin.com/in/budu-koomson-koomson-3009a573",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 0,
+       "connections": 0,
+       "verified": false,
+       "location": "Egypt",
+       "industry": "",
+       "experience": [],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@budukoomson",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@budukoomson",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 1,
+    "linkedin_candidates": 5,
+    "linkedin_in_country": 3,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 2,
+   "name": "Pappa Amadou Gueye",
+   "email": "papaamadou978@gmail.com",
+   "city": "senegal",
+   "country": "SN",
+   "country_name": "Senegal",
+   "flag": "🇸🇳",
+   "linkedin": {
+    "candidates": [],
+    "errors": [
+     {
+      "query": "Pappa Amadou Gueye",
+      "error": "4XX page - dead page. Looks like this page is off the market."
+     },
+     {
+      "query": "Pappa Gueye",
+      "error": "4XX page - dead page. Looks like this page is off the market."
+     }
+    ]
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@papaamadou978",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@papaamadou978",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 0,
+    "linkedin_candidates": 0,
+    "linkedin_in_country": 0,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": false,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 3,
+   "name": "Mame Diarra Sekou Samb",
+   "email": "boussosekou@gmail.com",
+   "city": "sn",
+   "country": "SN",
+   "country_name": "Senegal",
+   "flag": "🇸🇳",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Mame Diara SAMB",
+      "location": "Senegal",
+      "experience": "EXBAT, +5 more",
+      "education": "2 total",
+      "url": "https://sn.linkedin.com/in/mame-diara-samb-a23890185",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "ingénieure géologue géotechnicienne",
+       "about": "",
+       "followers": 449,
+       "connections": 447,
+       "verified": false,
+       "location": "Senegal",
+       "industry": "Construction",
+       "experience": [
+        {
+         "position": "ingénieure geotechnocienne, quaoiticienne",
+         "company": "EXBAT",
+         "company_url": "https://www.linkedin.com/company/exbat/",
+         "start": "Feb 2025",
+         "end": "Jun 2026",
+         "type": "Full-time",
+         "location": "Sédhiou Region, Senegal",
+         "duration": "1 yr 5 mos"
+        },
+        {
+         "position": "ingénieure geotechnocienne quaoiticienne",
+         "company": "China Road and Bridge Corporation (CRBC)",
+         "company_url": "https://www.linkedin.com/company/crbc/",
+         "start": "Nov 2023",
+         "end": "Jan 2025",
+         "type": "",
+         "location": "Birkelane, Kaffrine Region, Senegal",
+         "duration": "1 yr 3 mos"
+        },
+        {
+         "position": "Geotechnical Engineer",
+         "company": "GEOTOP INGENIERIA S.A.S",
+         "company_url": "https://www.linkedin.com/company/geotop-ingenieria-s.a.s/",
+         "start": "Sep 2020",
+         "end": "Dec 2022",
+         "type": "",
+         "location": "Senegal",
+         "duration": "2 yrs 4 mos"
+        },
+        {
+         "position": "Quality Responsible",
+         "company": "Consortium d'Entreprises - CDE",
+         "company_url": "https://www.linkedin.com/company/cde-sn/",
+         "start": "Oct 2020",
+         "end": "Aug 2021",
+         "type": "Part-time",
+         "location": "Saint-Louis Region, Senegal",
+         "duration": "11 mos"
+        },
+        {
+         "position": "Stagiaire",
+         "company": "Sococim Industries, VICAT Group",
+         "company_url": "https://www.linkedin.com/company/sococim-industries-vicat-group/",
+         "start": "Sep 2019",
+         "end": "Nov 2019",
+         "type": "Internship",
+         "location": "Senegal",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Stagiaire",
+         "company": "HENAN CHINE",
+         "company_url": "https://www.linkedin.com/company/henan-chine/",
+         "start": "Oct 2018",
+         "end": "Oct 2018",
+         "type": "",
+         "location": "",
+         "duration": "1 mo"
+        }
+       ],
+       "education": [
+        {
+         "school": "Institut des Sciences de la Terre",
+         "degree": "",
+         "field": "",
+         "start": "Nov 2014",
+         "end": "Nov 2020"
+        },
+        {
+         "school": "EnglishScore",
+         "degree": "B2",
+         "field": "English",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Microsoft Project",
+        "Sens de l’organisation",
+        "Curiosité intellectuelle",
+        "Compétences analytiques",
+        "Autodesk Robot Structural Analysis",
+        "Compétences interpersonnelles",
+        "AutoCAD",
+        "Revit",
+        "Civil 3D"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mame Diarra Samb",
+      "location": "Senegal",
+      "experience": "Helen Keller Intl, +5 more",
+      "education": "2 total",
+      "url": "https://sn.linkedin.com/in/mame-diarra-samb-90539b56",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Technical Assistant Nutrition",
+       "about": "",
+       "followers": 46,
+       "connections": 44,
+       "verified": false,
+       "location": "Senegal",
+       "industry": "Wellness and Fitness Services",
+       "experience": [
+        {
+         "position": "Technical Assistant Nutrition",
+         "company": "Helen Keller Intl",
+         "company_url": "https://www.linkedin.com/company/helenkellerintl/",
+         "start": "Aug 2024",
+         "end": "Present",
+         "type": "",
+         "location": "",
+         "duration": "2 yrs 5 mos"
+        },
+        {
+         "position": "Assistante Technique Nutrition",
+         "company": "UNICEF/DAN",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=UNICEF%2FDAN",
+         "start": "Mar 2020",
+         "end": "Aug 2024",
+         "type": "",
+         "location": "Diourbel Region, Senegal",
+         "duration": "4 yrs 6 mos"
+        },
+        {
+         "position": "Assistante Technique Nutrition",
+         "company": "UNICEF/DAN",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=UNICEF%2FDAN",
+         "start": "Oct 2019",
+         "end": "Jan 2020",
+         "type": "",
+         "location": "Région Médicale de Fatick",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Assistante Technique Nutrition",
+         "company": "Nutrition International/DAN",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Nutrition+International%2FDAN",
+         "start": "Nov 2018",
+         "end": "Mar 2019",
+         "type": "",
+         "location": "Région Médicale de Fatick",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Assistante Technique Nutrition",
+         "company": "UNICEF/DAN",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=UNICEF%2FDAN",
+         "start": "2013",
+         "end": "Jul 2018",
+         "type": "",
+         "location": "Région médicale de Fatick",
+         "duration": "5 yrs 7 mos"
+        },
+        {
+         "position": "Assistante Technique Nutrition",
+         "company": "UNICEF/Direction de la Santé de la Reproduction et de la Survie de l'Enfant (DSRSE)",
+         "company_url": "",
+         "start": "Jun 2013",
+         "end": "Aug 2013",
+         "type": "",
+         "location": "Dakar Region, Senegal",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Assistante de Projet à la riposte contre la malnutrition",
+         "company": "UNICEF/Division Alimentation, Nutrition et Survie de l'Enfant (DANSE)",
+         "company_url": "",
+         "start": "Jun 2012",
+         "end": "Dec 2012",
+         "type": "",
+         "location": "Dakar Region, Senegal",
+         "duration": "7 mos"
+        },
+        {
+         "position": "Chercheur junior",
+         "company": "Division Alimentation, Nutrition et Survie de l'Enfant (DANSE)/Micronutriment Initiative (MI)",
+         "company_url": "",
+         "start": "Jan 2012",
+         "end": "Feb 2012",
+         "type": "",
+         "location": "Dakar Region, Senegal",
+         "duration": "2 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)/Institut de Population Développement et Santé de la Reproduction (IPDSR)",
+         "degree": "Master 2 en Population, Développement et Santé",
+         "field": "Sciences humaines et Sociales",
+         "start": "Oct 2009",
+         "end": "Jul 2011"
+        },
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "",
+         "field": "Étude des sciences humaines et Sociales ",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "",
+         "field": "Geographe de la Santé ",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Enquête de terrain ",
+        "Recherche quantitative",
+        "Recherche qualitative",
+        "Analyse des données",
+        "Gestion de projet",
+        "Spécialiste en Santé communautaire ",
+        "Spécialiste en Suivi Évaluation ",
+        "Spécialiste en Nutrition ",
+        "Géographe de la Santé "
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mame Mariama SAMB",
+      "location": "Senegal",
+      "experience": "Schneider Electric, +4 more",
+      "education": "2 total",
+      "url": "https://sn.linkedin.com/in/mame-mariama-samb-0a2372172",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "Élève ingénieure en Électromécanique et Systèmes automatisés",
+       "followers": 168,
+       "connections": 168,
+       "verified": false,
+       "location": "Senegal",
+       "industry": "Appliances, Electrical, and Electronics Manufacturing",
+       "experience": [
+        {
+         "position": "Représentante technico-commercial",
+         "company": "Schneider Electric",
+         "company_url": "https://www.linkedin.com/company/schneider-electric/",
+         "start": "Dec 2022",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Dakar Region, Senegal",
+         "duration": "4 yrs 1 mo"
+        },
+        {
+         "position": "Technicienne d’études",
+         "company": "B2EI - Bureau d’Etude & d’Intégration",
+         "company_url": "https://www.linkedin.com/company/b2ei-sn/",
+         "start": "Jul 2022",
+         "end": "Nov 2022",
+         "type": "Internship",
+         "location": "Dakar Region, Senegal",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Technicienne en énergie solaire",
+         "company": "NRJSOLAIRE",
+         "company_url": "https://www.linkedin.com/company/nrjsolaire/",
+         "start": "Apr 2022",
+         "end": "Apr 2022",
+         "type": "Internship",
+         "location": "Dakar Region, Senegal",
+         "duration": "1 mo"
+        },
+        {
+         "position": "Technicienne",
+         "company": "Hôpital Principal de Dakar",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=H%C3%B4pital+Principal+de+Dakar",
+         "start": "Jul 2021",
+         "end": "Aug 2021",
+         "type": "Internship",
+         "location": "Dakar Region, Senegal",
+         "duration": "2 mos"
+        },
+        {
+         "position": "Technicienne",
+         "company": "FROiD EXPRESS",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=FROiD+EXPRESS",
+         "start": "Jul 2020",
+         "end": "Sep 2020",
+         "type": "Internship",
+         "location": "Dakar Region, Senegal",
+         "duration": "3 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "ESEBAT Dakar",
+         "degree": "Licence",
+         "field": "Electrotechnique",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "ESEBAT Dakar",
+         "degree": "Master 2 (M2)",
+         "field": "Ingénierie électromécanique et Systemes Automatisés",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "Master",
+         "field": "Physiques, Chimie, Science de la matière",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Maintenance des climatiseurs",
+        "Installation des climatiseurs",
+        "Dimensionnement",
+        "Rapsody",
+        "Ecodial",
+        "AutoCAD"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mame Diarra Samb",
+      "location": "Towson, MD",
+      "experience": "Trader Joe's, +3 more",
+      "education": "4 total",
+      "url": "https://www.linkedin.com/in/mame-diarra-samb-36a072197",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "A first year student at the University of Maryland Global Campus",
+       "about": "",
+       "followers": 31,
+       "connections": 32,
+       "verified": true,
+       "location": "Towson, Maryland, United States",
+       "industry": "Business Consulting and Services",
+       "experience": [
+        {
+         "position": "Crew Member",
+         "company": "Trader Joe's",
+         "company_url": "https://www.linkedin.com/company/trader-joe%27s/",
+         "start": "Sep 2023",
+         "end": "Present",
+         "type": "",
+         "location": "",
+         "duration": "3 yrs 4 mos"
+        },
+        {
+         "position": "Office Administrative Assistant",
+         "company": "MoCo Reconnect",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=MoCo+Reconnect",
+         "start": "Jul 2023",
+         "end": "Nov 2023",
+         "type": "Internship",
+         "location": "",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Content Creator",
+         "company": "B’Visioun",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=B%E2%80%99Visioun",
+         "start": "Jul 2022",
+         "end": "Aug 2022",
+         "type": "",
+         "location": "",
+         "duration": "2 mos"
+        },
+        {
+         "position": "Customer Service Specialist",
+         "company": "Ndeye Hair Braiding LLC",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Ndeye+Hair+Braiding+LLC",
+         "start": "Feb 2022",
+         "end": "Jun 2022",
+         "type": "",
+         "location": "",
+         "duration": "5 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "University of Maryland Global Campus",
+         "degree": "Bachelor's degree",
+         "field": "Business Administration and Management, General",
+         "start": "Aug 2024",
+         "end": "Dec 2025"
+        },
+        {
+         "school": "Montgomery College",
+         "degree": "Associate's degree",
+         "field": "Business",
+         "start": "Sep 2021",
+         "end": "May 2024"
+        },
+        {
+         "school": "Northwood High School",
+         "degree": "High School Diploma",
+         "field": "",
+         "start": "Aug 2020",
+         "end": "May 2024"
+        },
+        {
+         "school": "Latin American Youth Center",
+         "degree": "",
+         "field": "",
+         "start": "Jun 2022",
+         "end": "Jul 2022"
+        }
+       ],
+       "skills": [
+        "Leadership",
+        "Communication",
+        "Job Scanning",
+        "Sanitation",
+        "Content Creation",
+        "Customer Service",
+        "Greeting Customers",
+        "Service Desk Management",
+        "Client Prospecting",
+        "Receptionist Duties",
+        "English",
+        "Wolof",
+        "Job Readiness",
+        "Presenting Proposals",
+        "Payment Card Processing",
+        "Client Presentation",
+        "Multilingual"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mame Diarra Samb",
+      "location": "United Kingdom",
+      "experience": "Deloitte, +5 more",
+      "education": "2 total",
+      "url": "https://uk.linkedin.com/in/mame-diarra-samb-9a108597",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Associate Director Financial Risk Advisory at Deloitte | Ex-EBA | Ex-BNP Paribas",
+       "about": "SME and leader with comprehensive experience in credit risk, financial regulation, and quantitative analysis, I have a background spanning regulatory compliance, risk management, and advisory roles. My career journey through positions in a major bank, the EBA (European Banking Authority), and a Big 4 consultancy has equipped me to effectively develop, analyse, and oversee regulatory policies, ensuring full alignment with international standards and evolving regulatory requirements. My strengths lie in leading risk oversight, regulatory reporting, and policy development, while fostering cross-functional alignment and compliance. I have led high-impact initiatives, bringing a data-driven approach to manage complex regulatory requirements and interpret evolving regulations.\n\nMy competences and skills are :\n- Credit risk \n- Risk management (2LoD)\n- Regulatory capital calculation / P1\n- Discl",
+       "followers": 444,
+       "connections": 440,
+       "verified": false,
+       "location": "United Kingdom",
+       "industry": "",
+       "experience": [
+        {
+         "position": "Associate Director Risk Advisory",
+         "company": "Deloitte",
+         "company_url": "https://www.linkedin.com/company/deloitte/",
+         "start": "Nov 2021",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "",
+         "duration": "5 yrs 2 mos"
+        },
+        {
+         "position": "Policy Officer",
+         "company": "European Banking Authority - EU Commission",
+         "company_url": "https://www.linkedin.com/company/european-banking-authority/",
+         "start": "Mar 2019",
+         "end": "Aug 2021",
+         "type": "Full-time",
+         "location": "London, England, United Kingdom and Paris, France",
+         "duration": "2 yrs 6 mos"
+        },
+        {
+         "position": "Statistician",
+         "company": "European Banking Authority - EU Commission",
+         "company_url": "https://www.linkedin.com/company/european-banking-authority/",
+         "start": "Sep 2015",
+         "end": "Mar 2019",
+         "type": "Full-time",
+         "location": "London, Canary Wharf, United Kingdom",
+         "duration": "3 yrs 7 mos"
+        },
+        {
+         "position": "Credit risk manager - Senior statistical analyst",
+         "company": "BNP Paribas",
+         "company_url": "https://www.linkedin.com/company/bnp-paribas/",
+         "start": "Sep 2010",
+         "end": "Aug 2015",
+         "type": "Full-time",
+         "location": "Paris",
+         "duration": "5 yrs"
+        },
+        {
+         "position": "Credit risk analyst - statistical analyst",
+         "company": "BNP Paribas",
+         "company_url": "https://www.linkedin.com/company/bnp-paribas/",
+         "start": "Sep 2009",
+         "end": "Sep 2010",
+         "type": "Full-time",
+         "location": "Paris, Île-de-France, France",
+         "duration": "1 yr 1 mo"
+        },
+        {
+         "position": "Statistical analysis internship",
+         "company": "Credit Agricole Consumer Finance (CACF)",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Credit+Agricole+Consumer+Finance+%28CACF%29",
+         "start": "2009",
+         "end": "2009",
+         "type": "",
+         "location": "Greater Lille Metropolitan Area",
+         "duration": "Less than a year"
+        },
+        {
+         "position": "Economic research internship",
+         "company": "National Institute of Agricultural Research INRA",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=National+Institute+of+Agricultural+Research+INRA",
+         "start": "2008",
+         "end": "2008",
+         "type": "",
+         "location": "Greater Paris Metropolitan Region",
+         "duration": "Less than a year"
+        },
+        {
+         "position": "Biostatistic research internship",
+         "company": "National Institute for Health and Medical Research INSERM",
+         "company_url": "",
+         "start": "2006",
+         "end": "2006",
+         "type": "",
+         "location": "Nancy",
+         "duration": "Less than a year"
+        }
+       ],
+       "education": [
+        {
+         "school": "Charles de Gaulle University in Lille (France)",
+         "degree": "Master's Degree",
+         "field": "1st year of Mathematics and Information Technology spe. in economic and statistical engineering",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Charles de Gaulle University in Lille (France)",
+         "degree": "Master's Degree",
+         "field": "2nd year of Mathematics and Information Technology spe. in economic and statistical engineering",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Charles de Gaulle University in Lille (France)",
+         "degree": "Bachelor's Degree",
+         "field": "Mathematics and information technology spe. economic and statistical engineering",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Metz Institute of Technology (France)",
+         "degree": "University Degree in Technology (a 2-year degree)",
+         "field": "Statistics and Data Processing",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Governance, Risk Management, and Compliance (GRC)",
+        "Policies & Procedures",
+        "People Management",
+        "Internal Audits",
+        "Basel 3.1",
+        "S166",
+        "Pillar 3 disclosures",
+        "Pillar3 disclosures",
+        "Pillar 1",
+        "2LoD",
+        "Policy drafting",
+        "Policy Development",
+        "Public Policy",
+        "CRR",
+        "CRD",
+        "Credit Risk Management",
+        "Regulatory Reporting",
+        "COREP",
+        "Quality Control Reporting",
+        "Policy impact assessment",
+        "Financial Regulation",
+        "Banking supervision",
+        "Regulatory Capital",
+        "Credit Scoring",
+        "Modelling",
+        "Statistical Modeling",
+        "Machine Learning",
+        "Multivariate Statistics",
+        "Econometrics",
+        "Economics",
+        "Research Skills",
+        "Data Processing",
+        "Large-scale Data Processing",
+        "Statistics",
+        "Statistical Data Analysis",
+        "- Credit risk",
+        "- Basel II / III regulation",
+        "- Basel II/III AIRB Approach",
+        "- Reportings / scorecards",
+        "- Analytics"
+       ],
+       "certifications": [],
+       "languages": [
+        {
+         "name": "English",
+         "level": "Professional working proficiency"
+        },
+        {
+         "name": "French",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "Spanish",
+         "level": "Limited working proficiency"
+        },
+        {
+         "name": "Wolof",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     },
+     {
+      "name": "Mame Diarra SAMB",
+      "location": "Differdange",
+      "experience": "Nestle, +2 more",
+      "education": "4 total",
+      "url": "https://lu.linkedin.com/in/mame-diarra-samb-50a9b7202",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Juriste diplômée en droit des affaires",
+       "about": "",
+       "followers": 882,
+       "connections": 632,
+       "verified": false,
+       "location": "Differdange, Luxembourg, Luxembourg",
+       "industry": "Law Practice",
+       "experience": [
+        {
+         "position": "Legal Trainee",
+         "company": "Nestle",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Nestle",
+         "start": "Nov 2024",
+         "end": "Sep 2025",
+         "type": "Internship",
+         "location": "Senegal",
+         "duration": "11 mos"
+        },
+        {
+         "position": "Assistante responsable ressources humaines",
+         "company": "iNOV'UP",
+         "company_url": "https://www.linkedin.com/company/inov-up/",
+         "start": "Apr 2024",
+         "end": "Mar 2025",
+         "type": "Part-time",
+         "location": "Martinique",
+         "duration": "1 yr"
+        },
+        {
+         "position": "Assistante juridique , Juriste- stagiaire",
+         "company": "Cabinet isma Daddis Sagna et Associés",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Cabinet+isma+Daddis+Sagna+et+Associ%C3%A9s",
+         "start": "Aug 2022",
+         "end": "Oct 2023",
+         "type": "Full-time",
+         "location": "Dakar,  place de la nation",
+         "duration": "1 yr 3 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "BEM Dakar",
+         "degree": "Master 2 (M2) Techniques comptables et fiscales",
+         "field": "Droit fiscal / taxation",
+         "start": "Mar 2024",
+         "end": "Mar 2025"
+        },
+        {
+         "school": "Université Amadou Hampaté Bâ",
+         "degree": "Master 1 en droit des affaires",
+         "field": "Droit des affaires",
+         "start": "Feb 2023",
+         "end": "Nov 2024"
+        },
+        {
+         "school": "Université Amadou Hampaté Bâ de Dakar",
+         "degree": "Licence en droit privé",
+         "field": "Sciences juridiques",
+         "start": "Nov 2019",
+         "end": "Jul 2022"
+        },
+        {
+         "school": "Les pédagogues S.A",
+         "degree": "Baccalauréat sciences économiques et sociales",
+         "field": "",
+         "start": "Oct 2014",
+         "end": "Jul 2019"
+        }
+       ],
+       "skills": [
+        "Comptabilité",
+        "Fiscalité d’entreprise",
+        "Droit fiscal",
+        "Droit des affaires",
+        "Droit des sociétés",
+        "Droit des contrats",
+        "Droit de l’entreprise",
+        "Droit ohada",
+        "Droit du travail",
+        "Droit international privé",
+        "Planification des affaires",
+        "Rédaction de contenu web",
+        "Rédaction d’articles de fond",
+        "Assistance administrative de direction",
+        "Travail de secrétariat",
+        "Recherche juridique",
+        "Documentation juridique",
+        "Affaires juridiques",
+        "Anglais",
+        "Rédaction juridique",
+        "Rédaction de rapport",
+        "Communication"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mame Diarra Samb",
+      "location": "United States",
+      "experience": "Rainbow Store",
+      "education": "2 total",
+      "url": "https://www.linkedin.com/in/mamedsamb9798",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "I recently graduated from the Community College of Philadelphia, aspire to explore the world of data analysis, and grow in that field.",
+       "about": "",
+       "followers": 168,
+       "connections": 168,
+       "verified": true,
+       "location": "United States",
+       "industry": "Software Development",
+       "experience": [
+        {
+         "position": "Salesperson",
+         "company": "Rainbow Store",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Rainbow+Store",
+         "start": "2018",
+         "end": "2020",
+         "type": "",
+         "location": "",
+         "duration": "2 yrs"
+        }
+       ],
+       "education": [
+        {
+         "school": "Community College of Philadelphia",
+         "degree": "Associate's Degree",
+         "field": "Mathematics",
+         "start": "Sep 2022",
+         "end": "Aug 2025"
+        },
+        {
+         "school": "John Fitzgerald Inc",
+         "degree": "High School Diploma",
+         "field": "General Science",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Computer Science",
+        "Microsoft PowerPoint",
+        "Calculus",
+        "Microsoft Excel",
+        "Public Speaking",
+        "Reasoning Skills",
+        "Statistical Concepts",
+        "Portfolio Management",
+        "SQL",
+        "Mathematical Analysis",
+        "Technical Ability",
+        "Data Transformation",
+        "Mathematics",
+        "Google Analytics",
+        "Trend Analysis",
+        "Google BigQuery",
+        "MySQL",
+        "Google Sheets",
+        "Pivot Tables",
+        "Data Cleaning",
+        "Science",
+        "Aggregation",
+        "Visualization",
+        "Data Interpretation",
+        "Data Visualization",
+        "Data Analysis",
+        "Research Methods",
+        "Dashboards",
+        "Python (Programming Language)",
+        "R (Programming Language)"
+       ],
+       "certifications": [
+        {
+         "title": "Google Data Analytics",
+         "issuer": "Google",
+         "issued": "May 2026"
+        },
+        {
+         "title": "Google Data Analytics Professional Certificate(v.3)",
+         "issuer": "Coursera",
+         "issued": "May 2026"
+        },
+        {
+         "title": "Google Data Analytics Specialization",
+         "issuer": "Google",
+         "issued": "May 2026"
+        },
+        {
+         "title": "Introduction to Data Analysis Using Python",
+         "issuer": "Google",
+         "issued": "May 2026"
+        },
+        {
+         "title": "Querying Databases Using SQL SELECT statement",
+         "issuer": "Coursera",
+         "issued": "May 2026"
+        },
+        {
+         "title": "Analyze Data to Answer Questions",
+         "issuer": "Google",
+         "issued": "Apr 2026"
+        },
+        {
+         "title": "Create Charts and Dashboard using Google Sheets",
+         "issuer": "Coursera",
+         "issued": "Apr 2026"
+        },
+        {
+         "title": "Create Charts and Dashboards Using Microsoft Excel",
+         "issuer": "Coursera",
+         "issued": "Apr 2026"
+        },
+        {
+         "title": "SQL Joins ",
+         "issuer": "Coursera",
+         "issued": "Apr 2026"
+        },
+        {
+         "title": "Share Data Through the Art of Visualization",
+         "issuer": "Google",
+         "issued": "Apr 2026"
+        },
+        {
+         "title": "Ask Questions to Make Data-Driven Decisions",
+         "issuer": "Google",
+         "issued": "Mar 2026"
+        },
+        {
+         "title": "Foundations: Data, Data, Everywhere",
+         "issuer": "Google",
+         "issued": "Mar 2026"
+        },
+        {
+         "title": "Prepare Data for Exploration",
+         "issuer": "Google",
+         "issued": "Mar 2026"
+        },
+        {
+         "title": "Process Data from Dirty to Clean",
+         "issuer": "Google",
+         "issued": "Mar 2026"
+        }
+       ],
+       "languages": [
+        {
+         "name": "English",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "French",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     },
+     {
+      "name": "Mame S.",
+      "location": "Luxembourg",
+      "experience": "EY, +3 more",
+      "education": "2 total",
+      "url": "https://lu.linkedin.com/in/mame-s-1298b674",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Financial Services Risk | Asset Management",
+       "about": "➡️ Dynamic and a continuous learner, I particularly enjoy being challenged in a role that utilizes both my 𝐭𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 and my interpersonal skills.\n\n➡️ I have 10 years of professional experience in consulting related to the financial services sectors including Insurance industry as well as Risk management. I had the opportunity to support several large groups in the definition\nand implementation of their strategy as well as in the management of major transformation projects. This has made me a seasoned leader who can orchestrate successful outcomes on a consistent basis (including demonstrating leadership skills by providing on-the-job coaching and, at times, supervising the work of more junior colleagues).\n\n➡️ Having lived and worked on 𝟑 𝐜𝐨𝐧𝐭𝐢𝐧𝐞𝐧𝐭𝐬 and multiple European countries, I have a world-oriented view of management consultancy cemented by fluency in 𝟑 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬. \n\nAs a",
+       "followers": 988,
+       "connections": 980,
+       "verified": false,
+       "location": "Luxembourg",
+       "industry": "Capital Markets",
+       "experience": [
+        {
+         "position": "Manager Risk & Finance ",
+         "company": "Chappuis Halder & Co. ",
+         "company_url": "https://www.linkedin.com/company/chappuis-halder/",
+         "start": "Jan 2022",
+         "end": "Present",
+         "type": "",
+         "location": "Montreal, Quebec, Canada",
+         "duration": "5 yrs"
+        },
+        {
+         "position": "Financial Services Risk : Advisory Asset Management & Insurance",
+         "company": "EY",
+         "company_url": "https://www.linkedin.com/company/ernstandyoung/",
+         "start": "Oct 2015",
+         "end": "Dec 2021",
+         "type": "",
+         "location": "Greater Paris Metropolitan Region",
+         "duration": "6 yrs 3 mos"
+        },
+        {
+         "position": "Risk & Performance Analyst",
+         "company": "European Fund Administration (EFA)",
+         "company_url": "https://www.linkedin.com/company/efa-luxembourg/",
+         "start": "Nov 2014",
+         "end": "Sep 2015",
+         "type": "",
+         "location": "Luxembourg",
+         "duration": "11 mos"
+        },
+        {
+         "position": "Financial Risk Analyst",
+         "company": "PRIMONIAL ASSET MANAGEMENT",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=PRIMONIAL+ASSET+MANAGEMENT+",
+         "start": "Sep 2014",
+         "end": "Nov 2014",
+         "type": "Internship",
+         "location": "Paris, Île-de-France, France",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Consultant en finance de marché",
+         "company": "JUMP Informatique",
+         "company_url": "https://www.linkedin.com/company/jump-informatique/",
+         "start": "Mar 2014",
+         "end": "Aug 2014",
+         "type": "Internship",
+         "location": "14/20 Rue Pergolèse 75116 Paris",
+         "duration": "6 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Ecole Universitaire de Management - Réseau IAE - Clermont Ferrand - France",
+         "degree": "Marchés Financiers",
+         "field": "Marchés Financiers",
+         "start": "2013",
+         "end": "2014"
+        },
+        {
+         "school": "Université de Rennes I",
+         "degree": "Master Ingénierie Economique et Financière",
+         "field": "Finance quantitative",
+         "start": "2008",
+         "end": "2013"
+        }
+       ],
+       "skills": [
+        "Analyse financière",
+        "Analyse des risques",
+        "VBA",
+        "Bloomberg",
+        "Marché financier",
+        "Gestion des risques",
+        "Finance d'entreprise",
+        "Microsoft Office",
+        "Finance quantitative",
+        "Reuters 3000",
+        "Financial Analysis",
+        "Quantitative Finance",
+        "Risk Management",
+        "ALM",
+        "Sphinx",
+        "Administration des fonds",
+        "Financial Markets",
+        "Corporate Finance",
+        "Smartco",
+        "Business Objects",
+        "Python"
+       ],
+       "certifications": [
+        {
+         "title": "FRM (Financial Risk Manager)",
+         "issuer": "Global Association of Risk Professionals (GARP)",
+         "issued": "Jan 2023"
+        },
+        {
+         "title": "CFA Level 1",
+         "issuer": "CFA Institute",
+         "issued": "Jan 2022"
+        }
+       ],
+       "languages": [
+        {
+         "name": "Anglais",
+         "level": "Full professional proficiency"
+        },
+        {
+         "name": "Arabe",
+         "level": "Elementary proficiency"
+        },
+        {
+         "name": "Français",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@boussosekou",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@boussosekou",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 1,
+    "linkedin_candidates": 8,
+    "linkedin_in_country": 3,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 4,
+   "name": "Solomon French",
+   "email": "snbfrench@gmail.com",
+   "city": "accra",
+   "country": "GH",
+   "country_name": "Ghana",
+   "flag": "🇬🇭",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Solomon French",
+      "location": "Perth, WA",
+      "experience": "Ecocene, +3 more",
+      "education": "1 total",
+      "url": "https://au.linkedin.com/in/solomon-french-99a1b7223",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Environmental Scientist - Zoologist",
+       "about": "",
+       "followers": 82,
+       "connections": 80,
+       "verified": false,
+       "location": "Perth, Western Australia, Australia",
+       "industry": "Environmental Services",
+       "experience": [
+        {
+         "position": "Environmental Scientist",
+         "company": "Ecocene",
+         "company_url": "https://www.linkedin.com/company/ecocene-natural-futures/",
+         "start": "Apr 2024",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "",
+         "duration": "2 yrs 9 mos"
+        },
+        {
+         "position": "Field Assistant - Zoologist",
+         "company": "Ecologia Environmental Consultants",
+         "company_url": "https://www.linkedin.com/company/ecologia-environment/",
+         "start": "Aug 2023",
+         "end": "Mar 2024",
+         "type": "",
+         "location": "",
+         "duration": "8 mos"
+        },
+        {
+         "position": "Administration Assistant - Clinical Services",
+         "company": "Rocky Bay",
+         "company_url": "https://www.linkedin.com/company/rocky-bay/",
+         "start": "May 2021",
+         "end": "Jan 2023",
+         "type": "Part-time",
+         "location": "",
+         "duration": "1 yr 9 mos"
+        },
+        {
+         "position": "Journalist and Photographer - World News Desk",
+         "company": "The Jakarta Post",
+         "company_url": "https://www.linkedin.com/company/the-jakarta-post/",
+         "start": "Jan 2018",
+         "end": "Feb 2018",
+         "type": "Internship",
+         "location": "Jakarta, Indonesia",
+         "duration": "2 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Murdoch University",
+         "degree": "Bachelor of Science - BS",
+         "field": "Environmental Science, Environmental Management & Sustainability",
+         "start": "2017",
+         "end": "Jun 2021"
+        }
+       ],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Solomon French",
+      "location": "United States",
+      "experience": "Align Right Realty",
+      "education": "1 total",
+      "url": "https://www.linkedin.com/in/solomon-french-86ab56344",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Real Estate Sales and Consultant /Pro. with 7+ years of experience, including 3 years of award winning production in new home sales. Skilled in establishing trusting relationships and in delivering customer experience.",
+       "about": "Expert Guidance for Home Buyers:\nAs a real estate sales professional and consultant, I specialize in assisting families, single parents, first-time home buyers, and investors in finding their ideal home in the location of their choice. Whether clients are relocating or moving to a different neighborhood, I am committed to ensuring they receive the greatest value for their investment and secure the home of their dreams.",
+       "followers": 1,
+       "connections": 1,
+       "verified": true,
+       "location": "United States",
+       "industry": "Real Estate",
+       "experience": [
+        {
+         "position": "Real Estate Sales Consultant",
+         "company": "Align Right Realty",
+         "company_url": "https://www.linkedin.com/company/align-right-realty/",
+         "start": "Nov 2018",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "Tampa, Florida, United States",
+         "duration": "8 yrs 2 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "DeVry University",
+         "degree": "",
+         "field": "",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Sales",
+        "Residential Real Estate",
+        "Real Estate",
+        "Construction",
+        "Suitability"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Solomon French",
+      "location": "United States",
+      "experience": "",
+      "education": "",
+      "url": "https://www.linkedin.com/in/solomon-french-05384632",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 0,
+       "connections": 0,
+       "verified": false,
+       "location": "United States",
+       "industry": "",
+       "experience": [],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Solomon French",
+      "location": "Las Vegas, NV",
+      "experience": "Planet 13 Las Vegas, +1 more",
+      "education": "",
+      "url": "https://www.linkedin.com/in/solomon-french-4b69203a6",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Budtender at Planet 13 Las Vegas",
+       "about": "",
+       "followers": 2,
+       "connections": 2,
+       "verified": false,
+       "location": "Las Vegas, Nevada, United States",
+       "industry": "Retail",
+       "experience": [
+        {
+         "position": "Customer Service Representative",
+         "company": "Top Notch THC",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Top+Notch+THC",
+         "start": "",
+         "end": "",
+         "type": "",
+         "location": "",
+         "duration": ""
+        },
+        {
+         "position": "Budtender",
+         "company": "Planet 13 Las Vegas",
+         "company_url": "https://www.linkedin.com/company/planet13lasvegas/",
+         "start": "Mar 2026",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "North America",
+         "duration": "10 mos"
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Solomon French",
+      "location": "London",
+      "experience": "Montys Catering",
+      "education": "",
+      "url": "https://uk.linkedin.com/in/solomon-french-6a9327296",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Chef at Montys Catering",
+       "about": "",
+       "followers": 0,
+       "connections": 0,
+       "verified": false,
+       "location": "London, England, United Kingdom",
+       "industry": "",
+       "experience": [
+        {
+         "position": "Chef",
+         "company": "Montys Catering",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Montys+Catering",
+         "start": "",
+         "end": "",
+         "type": "Part-time",
+         "location": "",
+         "duration": ""
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@snbfrench",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "found",
+    "tried": [
+     {
+      "handle": "@snbfrench",
+      "error": null
+     }
+    ],
+    "profile": {
+     "handle": "@snbfrench",
+     "display_name": "solomon1945@hotmail.com",
+     "followers": 1,
+     "following": 5,
+     "posts_count": 0,
+     "is_verified": false,
+     "location": "",
+     "biography": "",
+     "date_joined": "2023-10-27T20:02:10.000Z",
+     "external_link": "",
+     "url": "https://x.com/snbfrench",
+     "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+     "banner": null,
+     "posts": [],
+     "signal": {
+      "label": "strong",
+      "score": 2,
+      "reasons": [
+       "display name matches: solomon",
+       "handle equals email local part"
+      ]
+     }
+    }
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 2,
+    "linkedin_candidates": 5,
+    "linkedin_in_country": 0,
+    "max_followers": 1,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": true,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 5,
+   "name": "Mamadou Cellou DIALLO",
+   "email": "cellouze60@gmail.com",
+   "city": "Guediawaye",
+   "country": "SN",
+   "country_name": "Senegal",
+   "flag": "🇸🇳",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Mamadou Cellou DIALLO",
+      "location": "Dakar",
+      "experience": "Saint Pierre Grand Dakar , +3 more",
+      "education": "2 total",
+      "url": "https://sn.linkedin.com/in/mamadou-cellou-diallo-90030023a",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Mathématicien,  Data analyst",
+       "about": "Diplômé en mathématiques et informatique de l'Université Cheikh Anta Diop de Dakar, j'exerce actuellement en tant qu'évaluateur de la qualité chez BARE INTERNATIONAL ET ISC-CX tout en enseignant des matières telles que les mathématiques. Mes compétences en data science et en analyse de données se reflètent dans ma capacité à résoudre des problèmes et à améliorer les opérations quotidiennes.\n\nMon engagement dans l'enseignement m'a permis de développer une pédagogie adaptative et innovante, contribuant au développement professionnel des élèves. En collaboration avec mes collègues, nous partageons l'objectif d'offrir un enseignement de qualité et de promouvoir une culture de l'excellence académique, tout en valorisant la diversité des perspectives et des expériences au sein de notre équipe.",
+       "followers": 388,
+       "connections": 381,
+       "verified": true,
+       "location": "Dakar, Dakar Region, Senegal",
+       "industry": "Primary and Secondary Education",
+       "experience": [
+        {
+         "position": "Professeur stagiaire ",
+         "company": "Saint Pierre Grand Dakar",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Saint+Pierre+Grand+Dakar+",
+         "start": "Feb 2024",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Dakar Region, Senegal",
+         "duration": "2 yrs 11 mos"
+        },
+        {
+         "position": "Évaluateur de la qualité",
+         "company": "BARE International",
+         "company_url": "https://www.linkedin.com/company/bare-international/",
+         "start": "Jan 2022",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "Dakar Region, Senegal",
+         "duration": "5 yrs"
+        },
+        {
+         "position": "Évaluateur de la qualité",
+         "company": "BARE International",
+         "company_url": "https://www.linkedin.com/company/bare-international/",
+         "start": "Jan 2022",
+         "end": "Aug 2024",
+         "type": "Self-employed",
+         "location": "Dakar Region, Senegal",
+         "duration": "2 yrs 8 mos"
+        },
+        {
+         "position": "Professeur",
+         "company": "Jangalma ",
+         "company_url": "https://www.linkedin.com/company/groupe-jangalma-soutien-scolaire/",
+         "start": "Jan 2020",
+         "end": "Present",
+         "type": "Part-time",
+         "location": "Dakar, Dakar Region, Senegal",
+         "duration": "7 yrs"
+        },
+        {
+         "position": "Professeur de mathématiques",
+         "company": "Jangalma ",
+         "company_url": "https://www.linkedin.com/company/groupe-jangalma-soutien-scolaire/",
+         "start": "Jan 2020",
+         "end": "Aug 2024",
+         "type": "",
+         "location": "",
+         "duration": "4 yrs 8 mos"
+        },
+        {
+         "position": "Évaluateur de la qualité",
+         "company": "ISC-CX",
+         "company_url": "https://www.linkedin.com/company/isc-cx/",
+         "start": "Jan 2022",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "Dakar, Dakar Region, Senegal",
+         "duration": "5 yrs"
+        }
+       ],
+       "education": [
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "Master 2 (M2)",
+         "field": "Géométrie et applications ",
+         "start": "Nov 2023",
+         "end": "Dec 2024"
+        },
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "Licence",
+         "field": "Mathématiques et informatique",
+         "start": "Oct 2018",
+         "end": "Aug 2022"
+        },
+        {
+         "school": "Institut Ouest Africain de Mathématiques-IOAM",
+         "degree": "Doctorat",
+         "field": "Mathématiques",
+         "start": "Dec 2025",
+         "end": "Present"
+        },
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "Master ",
+         "field": "Géométrie et Applications",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Leadership d’équipe",
+        "Microsoft Outlook",
+        "Travail d’équipe",
+        "Français",
+        "Internet Explorer",
+        "Résolution de problèmes",
+        "Remboursements",
+        "Connaissances en informatique",
+        "Centre d’appel",
+        "Bienséance téléphone",
+        "Expérience client",
+        "Service clientèle",
+        "Conception de la recherche",
+        "Capacités de réflexion",
+        "Analytique",
+        "Impact social",
+        "Recherche de clients",
+        "Vente",
+        "Anglais",
+        "Satisfaction client",
+        "Programmation",
+        "Vision par ordinateur",
+        "Traitement automatique du langage naturel",
+        "Apprentissage automatique",
+        "Exploration des données",
+        "Modélisation prédictive",
+        "Visualisation de données",
+        "Administration de bases de données",
+        "Conseil",
+        "Contrôle des coûts",
+        "Contrôle qualité",
+        "Oracle Database",
+        "SQL Server Reporting Services (SSRS)",
+        "Ventes directes",
+        "Service client",
+        "C#",
+        "C (langage de programmation)",
+        "Microsoft Power BI",
+        "Intelligence artificielle (IA)",
+        "Science des données"
+       ],
+       "certifications": [
+        {
+         "title": "Certificat en data analysis",
+         "issuer": "FORCE-N Sénégal",
+         "issued": "Mar 2024"
+        },
+        {
+         "title": "Certificat en intelligence artificielle ",
+         "issuer": "FORCE-N Sénégal",
+         "issued": "Mar 2024"
+        },
+        {
+         "title": "Certificat en Développement mobile",
+         "issuer": "FORCE-N Sénégal",
+         "issued": "Jan 2024"
+        }
+       ],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou D. D.",
+      "location": "Dakar Region, Senegal",
+      "experience": "MoneyFlap, +6 more",
+      "education": "2 total",
+      "url": "https://sn.linkedin.com/in/mamadoudd/en",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Going like 🚀🚀",
+       "about": "Let's explore, dissect, and apply.",
+       "followers": 2111,
+       "connections": 2057,
+       "verified": true,
+       "location": "Dakar Region, Senegal",
+       "industry": "Financial Services",
+       "experience": [
+        {
+         "position": "Founder & CEO",
+         "company": "MoneyFlap",
+         "company_url": "https://www.linkedin.com/company/moneyflap/",
+         "start": "Aug 2021",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "",
+         "duration": "5 yrs 5 mos"
+        },
+        {
+         "position": "Entrepreneur at Unrest (London)",
+         "company": "Unrest",
+         "company_url": "https://www.linkedin.com/company/unrest-world/",
+         "start": "Mar 2023",
+         "end": "Aug 2023",
+         "type": "",
+         "location": "Greater London, England, United Kingdom",
+         "duration": "6 mos"
+        },
+        {
+         "position": "Business Development",
+         "company": "African Film & Arts Foundation Inc",
+         "company_url": "https://www.linkedin.com/company/african-film-arts-foundationinc/",
+         "start": "Jun 2021",
+         "end": "Aug 2021",
+         "type": "Part-time",
+         "location": "",
+         "duration": "3 mos"
+        },
+        {
+         "position": "COO & Tax Director",
+         "company": "SAFCorp (Statistics, Auditing, and Financial Corporation)",
+         "company_url": "https://www.linkedin.com/company/safcorp-statistics-auditing-and-financial-corporation/",
+         "start": "Apr 2020",
+         "end": "Apr 2021",
+         "type": "Full-time",
+         "location": "Johannesburg, Gauteng, South Africa",
+         "duration": "1 yr 1 mo"
+        },
+        {
+         "position": "Social Innovation Fellow ",
+         "company": "StartingBloc",
+         "company_url": "https://www.linkedin.com/company/startingbloc/",
+         "start": "Mar 2020",
+         "end": "Mar 2021",
+         "type": "",
+         "location": "",
+         "duration": "1 yr 1 mo"
+        },
+        {
+         "position": "WLF Ambassador",
+         "company": "World Literacy Foundation",
+         "company_url": "https://www.linkedin.com/company/worldliteracy/",
+         "start": "Jun 2020",
+         "end": "Oct 2020",
+         "type": "",
+         "location": "",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Kectil Colleague",
+         "company": "The Kectil Program initiative of The Malmar Knowles Family Foundation",
+         "company_url": "https://www.linkedin.com/company/the-malmar-knowles-family-foundation-the-kectil-program/",
+         "start": "Feb 2020",
+         "end": "Jun 2020",
+         "type": "",
+         "location": "",
+         "duration": "5 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "African Leadership Academy",
+         "degree": "Maths - Physics - Entrepreneurship - African Studies",
+         "field": "Maths Physics French Entrepreneurship",
+         "start": "Sep 2019",
+         "end": "Jun 2021"
+        },
+        {
+         "school": "Trent University",
+         "degree": "Computer Software Engineering",
+         "field": "",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Python (Programming Language)",
+        "Digital Marketing",
+        "Soccer",
+        "Leadership",
+        "Youth Leadership",
+        "Web Design",
+        "Playstation",
+        "PS3",
+        "Financial Audits",
+        "Microsoft Office",
+        "Microsoft Excel",
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "Canva",
+        "Adobe Premiere Pro",
+        "Adobe InDesign",
+        "Tax Accounting",
+        "Logo Design",
+        "Branding & Identity",
+        "Project Management",
+        "Management Consulting",
+        "Financial Advisory",
+        "Corporate Finance",
+        "Teamwork",
+        "Finance",
+        "Financial Services",
+        "Communication",
+        "Graphic Design",
+        "Start-ups",
+        "Accounting",
+        "Data Analysis",
+        "New Business Development",
+        "Project Planning",
+        "Audit",
+        "Administration",
+        "CEO",
+        "COO",
+        "Information Technology"
+       ],
+       "certifications": [],
+       "languages": [
+        {
+         "name": "English",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "French",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "Pulaar ",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "Wolof",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     },
+     {
+      "name": "Mamadou Cellou Diallo",
+      "location": "Guinea",
+      "experience": "DSD GUINEE, +2 more",
+      "education": "1 total",
+      "url": "https://gn.linkedin.com/in/mcdafrica",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Founder & CEO",
+       "about": "",
+       "followers": 79,
+       "connections": 69,
+       "verified": false,
+       "location": "Guinea",
+       "industry": "IT Services and IT Consulting",
+       "experience": [
+        {
+         "position": "Fondateur & CEO",
+         "company": "Fasosmart",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Fasosmart",
+         "start": "Jan 2022",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Guinea",
+         "duration": "5 yrs"
+        },
+        {
+         "position": "Principal CEO",
+         "company": "Fasosmart",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Fasosmart",
+         "start": "Jan 2021",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Guinea",
+         "duration": "6 yrs"
+        },
+        {
+         "position": "Responsable informatique",
+         "company": "DSD GUINEE",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=DSD+GUINEE",
+         "start": "",
+         "end": "",
+         "type": "",
+         "location": "",
+         "duration": ""
+        },
+        {
+         "position": "Directeur technique",
+         "company": "TDSS - Tech Data Sécurisation & Systèmes",
+         "company_url": "https://www.linkedin.com/company/tdssgn/",
+         "start": "Jan 2023",
+         "end": "Present",
+         "type": "",
+         "location": "Conakry Region, Guinea",
+         "duration": "4 yrs"
+        }
+       ],
+       "education": [
+        {
+         "school": "Université Gamal Abdel Nasser de Conakry",
+         "degree": "License",
+         "field": "Telecom",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou Cellou Diallo",
+      "location": "Calgary, AB",
+      "experience": "Artificial Intelligence Club, +4 more",
+      "education": "1 total",
+      "url": "https://ca.linkedin.com/in/mamadou-cellou-diallo-990a85275",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "CS @ UCalgary | Former Identity Management Summer Student @ City of Calgary | Open to Co-op & Internship Roles",
+       "about": "I'm a Computer Science student at the University of Calgary in the Science Co-op program.\n\nI've worked in identity and access management at the City of Calgary, and I build full-stack projects with teams and on my own, mostly in Python, Java and TypeScript. That work has covered backend APIs, databases and search, Power BI reporting, and CI/CD pipelines that deploy to Azure with Docker and GitHub Actions.\n\nI'm open to co-op and internship roles in software development, identity and access, IT, cloud and DevOps, data, and security. I'm fluent in English and French.",
+       "followers": 721,
+       "connections": 718,
+       "verified": true,
+       "location": "Calgary, Alberta, Canada",
+       "industry": "Software Development",
+       "experience": [
+        {
+         "position": "Public Relations Executive",
+         "company": "Artificial Intelligence Club",
+         "company_url": "https://www.linkedin.com/company/uofc-artificial-intelligence-club/",
+         "start": "Oct 2024",
+         "end": "Present",
+         "type": "",
+         "location": "Calgary, Alberta, Canada",
+         "duration": "2 yrs 3 mos"
+        },
+        {
+         "position": "Identity Management Summer Student",
+         "company": "City of Calgary",
+         "company_url": "https://www.linkedin.com/company/city-of-calgary/",
+         "start": "May 2026",
+         "end": "Aug 2026",
+         "type": "Internship",
+         "location": "Calgary, Alberta, Canada",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Volunteer Full-Stack Developer",
+         "company": "SW Masjid/Mosque - Calgary Islamic Center",
+         "company_url": "https://www.linkedin.com/company/sw-masjid-mosque---calgary-islamic-center/",
+         "start": "Mar 2026",
+         "end": "Jun 2026",
+         "type": "",
+         "location": "Calgary, Alberta, Canada",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Science Ambassador",
+         "company": "UCalgary Science Ambassadors",
+         "company_url": "https://www.linkedin.com/company/ucalgary-science-ambassadors/",
+         "start": "Aug 2025",
+         "end": "Apr 2026",
+         "type": "",
+         "location": "Calgary, Alberta, Canada",
+         "duration": "9 mos"
+        },
+        {
+         "position": "Sales Associate",
+         "company": "Real Canadian Superstore",
+         "company_url": "https://www.linkedin.com/company/real-canadian-superstore/",
+         "start": "Nov 2023",
+         "end": "Sep 2025",
+         "type": "Permanent Part-time",
+         "location": "Calgary, Alberta, Canada",
+         "duration": "1 yr 11 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "University of Calgary",
+         "degree": "Bachelor of Science",
+         "field": "Computer Science",
+         "start": "May 2023",
+         "end": "Jun 2028"
+        }
+       ],
+       "skills": [
+        "ONNX",
+        "Django REST Framework",
+        "MySQL",
+        "Elasticsearch",
+        "Docker",
+        "OpenCV",
+        "FastAPI",
+        "Continuous Integration and Continuous Delivery (CI/CD)",
+        "Azure Container Apps",
+        "TypeScript",
+        "SQLAlchemy",
+        "React.js",
+        "Flask",
+        "SQL",
+        "Azure DevOps Services",
+        "ASP.NET Core",
+        "DAX",
+        "SAML 2.0",
+        "Azure AD B2C",
+        "Angular",
+        "OAuth",
+        "xUnit",
+        "Microsoft Power Query",
+        "Microsoft Power BI",
+        "Microsoft Azure",
+        "Denodo Platform",
+        "Leadership",
+        "Database Design",
+        "Encryption",
+        "Socket Programming",
+        "Multithreading",
+        "Concurrent Programming",
+        "Java Swing",
+        "JavaFX",
+        "SQLite",
+        "AES",
+        "Git",
+        "JUnit",
+        "Gitlab",
+        "Computer Networking"
+       ],
+       "certifications": [
+        {
+         "title": "Integrate Microsoft Graph in Your Applications",
+         "issuer": "LinkedIn",
+         "issued": "Mar 2026"
+        },
+        {
+         "title": "Microsoft Entra ID Fundamentals",
+         "issuer": "LinkedIn",
+         "issued": "Mar 2026"
+        },
+        {
+         "title": "Introduction to Identity and Access Management",
+         "issuer": "LinkedIn",
+         "issued": "Feb 2026"
+        },
+        {
+         "title": "International Student Mentor",
+         "issuer": "International Student Services, University of Calgary",
+         "issued": "Jan 2026"
+        }
+       ],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou Cellou Diallo",
+      "location": "Paris",
+      "experience": "Crédit Agricole Technologies et Services",
+      "education": "3 total",
+      "url": "https://fr.linkedin.com/in/mamadou-cellou-diallo-24a470184",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "AI Engineer | Data Engineer | Développeur Python - Direction Client",
+       "about": "",
+       "followers": 378,
+       "connections": 377,
+       "verified": false,
+       "location": "Paris, Île-de-France, France",
+       "industry": "IT Services and IT Consulting",
+       "experience": [
+        {
+         "position": "Data IA-Engineer | Développeur Python - Direction Client",
+         "company": "Crédit Agricole Technologies et Services",
+         "company_url": "https://www.linkedin.com/company/credit-agricole-technologies-et-services/",
+         "start": "Nov 2023",
+         "end": "Present",
+         "type": "Permanent",
+         "location": "Paris",
+         "duration": "3 yrs 2 mos"
+        },
+        {
+         "position": "Développeur Python(Machine Learning)  & Java - Direction Produit",
+         "company": "Crédit Agricole Technologies et Services",
+         "company_url": "https://www.linkedin.com/company/credit-agricole-technologies-et-services/",
+         "start": "Sep 2021",
+         "end": "Nov 2023",
+         "type": "Permanent",
+         "location": "Paris",
+         "duration": "2 yrs 3 mos"
+        },
+        {
+         "position": "Stagiaire en développement informatique",
+         "company": "Crédit Agricole Technologies et Services",
+         "company_url": "https://www.linkedin.com/company/credit-agricole-technologies-et-services/",
+         "start": "Apr 2021",
+         "end": "Sep 2021",
+         "type": "Internship",
+         "location": "Nantes",
+         "duration": "6 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "EPSI - L'école d'ingénierie informatique",
+         "degree": "Master en ingénierie",
+         "field": "Big Data et Intelligence Artificielle",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Université d'Angers",
+         "degree": "Licence",
+         "field": "Informatique",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Université Barack Obama",
+         "degree": "Licence",
+         "field": "MIAGE",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Amazon SageMaker",
+        "Amazon Bedrock",
+        "Apache Spark",
+        "Scala",
+        "Apache Phoenix",
+        "Python",
+        "FastAPI",
+        "Kubernetes",
+        "GitLab CI/CD",
+        "Semarchy XDI",
+        "Hive",
+        "Google Dataproc",
+        "Google BigQuery",
+        "TensorFlow",
+        "Dataproc",
+        "Hadoop",
+        "MicroStrategy",
+        "JavaScript",
+        "Python Data Scientist",
+        "Spring Boot",
+        "Docker",
+        "Java",
+        "C#",
+        "Angular",
+        "NLP",
+        "Machine Learning",
+        "PHP",
+        "C++",
+        "MySQL",
+        "PostgreSQL",
+        "Microsoft SQL Server",
+        "PyTorch"
+       ],
+       "certifications": [
+        {
+         "title": "Level 1 Generative Artificial Intelligence training",
+         "issuer": "Inetum",
+         "issued": "Dec 2025"
+        },
+        {
+         "title": "The key advanced concetps of Generative Artificial Intelligence",
+         "issuer": "Inetum",
+         "issued": "Dec 2025"
+        },
+        {
+         "title": "Apache Hadoop et Spark",
+         "issuer": "Blent.ai",
+         "issued": "Jan 2024"
+        },
+        {
+         "title": "L'essentiel de Kubernetes",
+         "issuer": "LinkedIn",
+         "issued": "Sep 2022"
+        },
+        {
+         "title": "Machine learning : Traitement du langage naturel avec Python",
+         "issuer": "LinkedIn",
+         "issued": "Sep 2022"
+        }
+       ],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou Cellou Diallo",
+      "location": "New York, NY",
+      "experience": "NAFA FINANCE GUINEE",
+      "education": "2 total",
+      "url": "https://www.linkedin.com/in/mamadou-cellou-diallo-5b1326255",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Cybersecurity Student at LaGuardia Community College | Aspiring IAM Professional | Active Directory | Identity & Access Management | IT Support",
+       "about": "I’m a cybersecurity student at LaGuardia Community College with a strong interest in Identity and Access Management (IAM).\n\nI’m currently developing hands-on skills in Active Directory, Windows Server 2022, user account management, security groups, and access controls through my personal home lab.\n\nMy previous experience in financial services and customer support has taught me the importance of responsibility, attention to detail, and protecting sensitive information.\n\nI’ve completed Google’s Foundations of Cybersecurity course and earned the IC3 Digital Literacy Certification.\n\nI’m looking for internship opportunities in IAM, cybersecurity, and IT support where I can apply my knowledge, learn from experienced professionals, and continue growing in the field.",
+       "followers": 139,
+       "connections": 138,
+       "verified": true,
+       "location": "New York, New York, United States",
+       "industry": "Computer and Network Security",
+       "experience": [
+        {
+         "position": "Cashier",
+         "company": "NAFA FINANCE GUINEE",
+         "company_url": "https://www.linkedin.com/company/nafa-finance-guin%C3%A9e/",
+         "start": "Mar 2021",
+         "end": "Jul 2023",
+         "type": "Full-time",
+         "location": "GUINEA",
+         "duration": "2 yrs 5 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "LaGuardia Community College",
+         "degree": "Associate of Applied  Science (A.A.S)",
+         "field": "CYBERSECURITY",
+         "start": "Sep 2026",
+         "end": "2028"
+        },
+        {
+         "school": "University General Lansana Conte ",
+         "degree": "Bachelor's Degree",
+         "field": "Sociology",
+         "start": "",
+         "end": "2020"
+        }
+       ],
+       "skills": [
+        "Access Control",
+        "User Account Management ",
+        "User Provisioning",
+        "Windows Server",
+        "Domain Name System (DNS)",
+        "Active Directory",
+        "Identity and Access Management (IAM)",
+        "Security Controls",
+        "Cyber Attack",
+        "Security Information and Event Management (SIEM)",
+        "Critical Thinking",
+        "Research Skills",
+        "Community Development",
+        "Social Research",
+        "IT Troubleshooting",
+        "Technical Documentation",
+        "Network Security",
+        "Windows Operating System",
+        "Computer Hardware",
+        "Problem Solving",
+        "Customer Service",
+        "Microsoft Office",
+        "Communication",
+        "Computer Networking",
+        "Technical Support",
+        "Information Security",
+        "Cybersecurity",
+        "Information Technology"
+       ],
+       "certifications": [
+        {
+         "title": "Foundations of Cybersecurity",
+         "issuer": "Google",
+         "issued": "Dec 2026"
+        },
+        {
+         "title": "IC3 Digital Literacy Certification (GS5)",
+         "issuer": "Certiport",
+         "issued": "Jun 2026"
+        }
+       ],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou Diallo",
+      "location": "New York, NY",
+      "experience": "BLK Capital Management, Corp, +4 more",
+      "education": "1 total",
+      "url": "https://www.linkedin.com/in/mamadou-diallo-b6b406225",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Finance Student @ Baruch",
+       "about": "",
+       "followers": 2686,
+       "connections": 2686,
+       "verified": false,
+       "location": "New York, New York, United States",
+       "industry": "Real Estate",
+       "experience": [
+        {
+         "position": "Equity Research Analyst",
+         "company": "BLK Capital Management, Corp",
+         "company_url": "https://www.linkedin.com/company/blk-capital-management/",
+         "start": "Mar 2025",
+         "end": "Present",
+         "type": "Part-time",
+         "location": "",
+         "duration": "1 yr 10 mos"
+        },
+        {
+         "position": "Internal Auditor",
+         "company": "Con Edison",
+         "company_url": "https://www.linkedin.com/company/con-edison/",
+         "start": "Aug 2024",
+         "end": "Sep 2026",
+         "type": "Internship",
+         "location": "",
+         "duration": "2 yrs 2 mos"
+        },
+        {
+         "position": "Debt Capital Markets",
+         "company": "Wells Fargo",
+         "company_url": "https://www.linkedin.com/company/wellsfargo/",
+         "start": "Jun 2026",
+         "end": "Aug 2026",
+         "type": "Internship",
+         "location": "",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Wall Street Bound Direct Scholar",
+         "company": "Wall Street Bound, Inc",
+         "company_url": "https://www.linkedin.com/company/wallstreetbound/",
+         "start": "Jun 2024",
+         "end": "Oct 2024",
+         "type": "",
+         "location": "",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Real Estate Analyst",
+         "company": "Project Destined",
+         "company_url": "https://www.linkedin.com/company/project-destined/",
+         "start": "Jan 2024",
+         "end": "Apr 2024",
+         "type": "Internship",
+         "location": "",
+         "duration": "4 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Baruch College",
+         "degree": "Bachelor of Business Administration - BBA",
+         "field": "Finance, and investments",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Asset Management",
+        "Commercial Real Estate",
+        "Underwriting",
+        "Acquisitions"
+       ],
+       "certifications": [
+        {
+         "title": "Securities Industry Essentials (SIE)",
+         "issuer": "FINRA",
+         "issued": "Sep 2024"
+        }
+       ],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou Diallo",
+      "location": "Bronx, NY",
+      "experience": "Guinean communauty in America, +6 more",
+      "education": "",
+      "url": "https://www.linkedin.com/in/mamadou-diallo-409581a0",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "CoFounder at Guinean Charity ",
+       "about": "",
+       "followers": 896,
+       "connections": 878,
+       "verified": true,
+       "location": "Bronx, New York, United States",
+       "industry": "Entertainment Providers",
+       "experience": [
+        {
+         "position": "Secretary of Arts and Culture",
+         "company": "Guinean communauty in America",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Guinean+communauty+in+America",
+         "start": "Jul 2022",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "New York, NY",
+         "duration": "4 yrs 6 mos"
+        },
+        {
+         "position": "CoFounder",
+         "company": "Guinean Charity ",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Guinean+Charity+",
+         "start": "Jan 2020",
+         "end": "Present",
+         "type": "",
+         "location": "New York, United States",
+         "duration": "7 yrs"
+        },
+        {
+         "position": "CEO and FOUNDER at Univers Culture LLC ",
+         "company": "Univers Culture LLC",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Univers+Culture+LLC+",
+         "start": "Sep 2017",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "New York, United States",
+         "duration": "9 yrs 4 mos"
+        },
+        {
+         "position": "Co-Fonder",
+         "company": "Guinean Community Club",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Guinean+Community+Club",
+         "start": "Jan 2017",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "New York, NY",
+         "duration": "10 yrs"
+        },
+        {
+         "position": "CoFounder & CEO",
+         "company": "African woman for good Governance Inc",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=African+woman+for+good+Governance+Inc",
+         "start": "Feb 2011",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "New York, NY",
+         "duration": "15 yrs 11 mos"
+        },
+        {
+         "position": "responsible for missions ",
+         "company": "Ministry of Culture ",
+         "company_url": "",
+         "start": "Feb 2010",
+         "end": "Present",
+         "type": "Contract",
+         "location": "Dixinn, Conakry Region, Guinea",
+         "duration": "16 yrs 11 mos"
+        },
+        {
+         "position": "CEO and Founder",
+         "company": "African Art and Culture  Federation Inc",
+         "company_url": "",
+         "start": "Aug 2026",
+         "end": "Dec 2026",
+         "type": "Freelance",
+         "location": "North America",
+         "duration": "5 mos"
+        }
+       ],
+       "education": [],
+       "skills": [
+        "Charity Work",
+        "Start-up Ventures",
+        "Customer Relationship Management (CRM)",
+        "Product Management",
+        "General Management",
+        "Union Concierge at Equity Residential NYC",
+        "Concierge Services at Culumbia University",
+        "Event Planning",
+        "Public Relations",
+        "Team Management",
+        "Travel Arrangements",
+        "Band Management",
+        "Music Production",
+        "Business Management",
+        "Music Management",
+        "Concierge Services",
+        "Event Production",
+        "Contract Negotiation",
+        "Property Realm Concierge"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Mamadou Diallo",
+      "location": "Silver Spring, MD",
+      "experience": "Consult Your Community, +4 more",
+      "education": "2 total",
+      "url": "https://www.linkedin.com/in/mdiallo1",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Economics & Business @ University of Maryland",
+       "about": "Feel free to reach to me at mpdiallo@teprmail.umd.edu",
+       "followers": 1266,
+       "connections": 1256,
+       "verified": true,
+       "location": "Silver Spring, Maryland, United States",
+       "industry": "Transportation, Logistics, Supply Chain and Storage",
+       "experience": [
+        {
+         "position": "Business Analyst",
+         "company": "Consult Your Community",
+         "company_url": "https://www.linkedin.com/company/consultyourcommunity/",
+         "start": "Sep 2026",
+         "end": "Present",
+         "type": "",
+         "location": "College Park, Maryland",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Active Brother",
+         "company": "Phi Chi Theta - Alpha Mu Chapter",
+         "company_url": "https://www.linkedin.com/company/phichitheta-alphamu/",
+         "start": "Mar 2026",
+         "end": "Present",
+         "type": "",
+         "location": "College Park, Maryland",
+         "duration": "10 mos"
+        },
+        {
+         "position": "Member",
+         "company": "Smith Business Academy",
+         "company_url": "https://www.linkedin.com/company/smith-business-academy/",
+         "start": "Sep 2025",
+         "end": "Present",
+         "type": "",
+         "location": "College Park, Maryland",
+         "duration": "1 yr 4 mos"
+        },
+        {
+         "position": "Embark Scholars Intern",
+         "company": "KPMG US",
+         "company_url": "https://www.linkedin.com/company/kpmg-us/",
+         "start": "Jun 2026",
+         "end": "Aug 2026",
+         "type": "Internship",
+         "location": "McLean, Virginia, United States",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Lead Teacher",
+         "company": "Panda Programmer",
+         "company_url": "https://www.linkedin.com/company/panda-programmer/",
+         "start": "Feb 2024",
+         "end": "Feb 2026",
+         "type": "Part-time",
+         "location": "Gaithersburg, Maryland, United States",
+         "duration": "2 yrs 1 mo"
+        },
+        {
+         "position": "Assistant Teacher",
+         "company": "Panda Programmer",
+         "company_url": "https://www.linkedin.com/company/panda-programmer/",
+         "start": "Nov 2023",
+         "end": "Feb 2024",
+         "type": "Part-time",
+         "location": "Gaithersburg, Maryland, United States",
+         "duration": "4 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "University of Maryland",
+         "degree": "Bachelor of Arts - BA",
+         "field": "Economics",
+         "start": "2025",
+         "end": "2028"
+        },
+        {
+         "school": "Montgomery College",
+         "degree": "Associate of Arts - AA",
+         "field": "Information Systems",
+         "start": "2023",
+         "end": "2025"
+        }
+       ],
+       "skills": [
+        "SQL",
+        "C++",
+        "Leadership",
+        "Python (Programming Language)",
+        "Microsoft Power BI"
+       ],
+       "certifications": [
+        {
+         "title": "Power BI Top Skills (2022)",
+         "issuer": "LinkedIn",
+         "issued": "Jul 2026"
+        },
+        {
+         "title": "Leadership",
+         "issuer": "Montgomery College",
+         "issued": "Jan 2024"
+        }
+       ],
+       "languages": [
+        {
+         "name": "English",
+         "level": "Native or bilingual proficiency"
+        },
+        {
+         "name": "French",
+         "level": "Professional working proficiency"
+        },
+        {
+         "name": "Fulah",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     },
+     {
+      "name": "Mamadou Diallo",
+      "location": "Quincy, MA",
+      "experience": "Cornell University College of Engineering, +1 more",
+      "education": "2 total",
+      "url": "https://www.linkedin.com/in/mamadou-aliou-diallo1",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Cornell Engineering Student | Electrical & Computer Engineering | Thrive Scholar | Embedded Systems, Robotics & Autonomous Vehicles | NCAA Division I Sprinter",
+       "about": "",
+       "followers": 749,
+       "connections": 749,
+       "verified": false,
+       "location": "Quincy, Massachusetts, United States",
+       "industry": "IT Services and IT Consulting",
+       "experience": [
+        {
+         "position": "Undergraduate Student Researcher",
+         "company": "Cornell University College of Engineering",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Cornell+University+College+of+Engineering",
+         "start": "Jun 2026",
+         "end": "Aug 2026",
+         "type": "Seasonal",
+         "location": "Ithaca, New York, United States",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Tutor",
+         "company": "Code Wiz",
+         "company_url": "https://www.linkedin.com/company/code-wiz/",
+         "start": "Nov 2024",
+         "end": "May 2025",
+         "type": "Internship",
+         "location": "275 Hancock St",
+         "duration": "7 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Cornell University",
+         "degree": "Electrical and Computer engineering",
+         "field": "Electrical and Electronics Engineering",
+         "start": "Aug 2025",
+         "end": "May 2029"
+        },
+        {
+         "school": "North Quincy High School",
+         "degree": "N/a",
+         "field": "",
+         "start": "Nov 2021",
+         "end": "Jun 2025"
+        }
+       ],
+       "skills": [
+        "Higher Education Research",
+        "Educational Research",
+        "Research Support",
+        "Research Writing",
+        "Institutional Research"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@cellouze60",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@cellouze60",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 1,
+    "linkedin_candidates": 10,
+    "linkedin_in_country": 2,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 6,
+   "name": "زواوي خليفي زهير",
+   "email": "khelifizouaoui925@gmail.com",
+   "city": "Doha",
+   "country": "QA",
+   "country_name": "Qatar",
+   "flag": "🇶🇦",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Zouhir Zouaoui",
+      "location": "France",
+      "experience": "",
+      "education": "",
+      "url": "https://fr.linkedin.com/in/zouhir-zouaoui-a37045128",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 1,
+       "connections": 1,
+       "verified": false,
+       "location": "France",
+       "industry": "",
+       "experience": [],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Zouhir Zouaoui",
+      "location": "France",
+      "experience": "MUSIQUES DE NUIT DIFFUSION",
+      "education": "",
+      "url": "https://fr.linkedin.com/in/zouhir-zouaoui-451742263",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Cariste",
+       "about": "",
+       "followers": 0,
+       "connections": 0,
+       "verified": false,
+       "location": "France",
+       "industry": "Truck Transportation",
+       "experience": [
+        {
+         "position": "Desponsable bar",
+         "company": "MUSIQUES DE NUIT DIFFUSION",
+         "company_url": "https://www.linkedin.com/company/musiques-de-nuit-diffusion/",
+         "start": "",
+         "end": "",
+         "type": "Permanent",
+         "location": "",
+         "duration": ""
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": [
+     {
+      "query": "زهير زواوي",
+      "error": "4XX page - dead page. Looks like this page is off the market."
+     }
+    ]
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@khelifizouaoui925",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@khelifizouaoui925",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 1,
+    "linkedin_candidates": 2,
+    "linkedin_in_country": 0,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 7,
+   "name": "Tafara Chigumo",
+   "email": "privilege.chigumo@gmail.com",
+   "city": "RANDBURG",
+   "country": "ZA",
+   "country_name": "South Africa",
+   "flag": "🇿🇦",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Privilege Tafara Chigumo",
+      "location": "约翰内斯堡地区",
+      "experience": "Resource Pot， +3更多",
+      "education": "总计 2",
+      "url": "https://za.linkedin.com/in/privilegechigumo",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Metals & Mining Executive | Commodity Trading | Renewable Energy | Strategic Partnerships | Sub-Saharan Africa",
+       "about": "",
+       "followers": 271,
+       "connections": 264,
+       "verified": true,
+       "location": "Johannesburg Metropolitan Area",
+       "industry": "Mining",
+       "experience": [
+        {
+         "position": "Executive Director",
+         "company": "Resource Pot",
+         "company_url": "https://www.linkedin.com/company/resource-pot/",
+         "start": "Mar 2022",
+         "end": "Present",
+         "type": "",
+         "location": "Johannesburg",
+         "duration": "4 yrs 10 mos"
+        },
+        {
+         "position": "Director",
+         "company": "Sentatonne Resources Group",
+         "company_url": "https://www.linkedin.com/company/sentatonne-resources-group/",
+         "start": "Feb 2018",
+         "end": "Present",
+         "type": "",
+         "location": "Johannesburg Area, South Africa",
+         "duration": "8 yrs 11 mos"
+        },
+        {
+         "position": "Finance",
+         "company": "Gap Draught",
+         "company_url": "https://www.linkedin.com/company/gap-draught/",
+         "start": "May 2015",
+         "end": "Feb 2018",
+         "type": "Full-time",
+         "location": "Sandton, South Africa",
+         "duration": "2 yrs 10 mos"
+        },
+        {
+         "position": "Finance ",
+         "company": "iMoblise Transportation Systems (Pty) Ltd",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=iMoblise+Transportation+Systems+%28Pty%29+Ltd",
+         "start": "Feb 2011",
+         "end": "Apr 2015",
+         "type": "",
+         "location": "Sandton, South Africa",
+         "duration": "4 yrs 3 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Great Zimbabwe University",
+         "degree": "B Com",
+         "field": "Accounting and Information Technology",
+         "start": "2002",
+         "end": "2006"
+        },
+        {
+         "school": "Sanyati Baptist High School",
+         "degree": "",
+         "field": "",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Trade Finance",
+        "Project Planning",
+        "Offtake Negotiations",
+        "Strategic Partnerships",
+        "Business Development Strategy",
+        "Business Strategy",
+        "Accounting",
+        "Business Analysis",
+        "Financial Analysis",
+        "Financial Reporting",
+        "Internal Controls",
+        "Managerial Finance",
+        "Corporate Finance",
+        "SAP",
+        "Team Management",
+        "Financial Accounting",
+        "Risk Management",
+        "Financial Planning",
+        "Strategic Financial Planning",
+        "Microsoft Excel",
+        "Budgets",
+        "Budgeting",
+        "Microsoft Office",
+        "Strategic Planning"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Tafara Chigumo",
+      "location": "City of Johannesburg",
+      "experience": "PriKud Technologies",
+      "education": "",
+      "url": "https://za.linkedin.com/in/tafara-chigumo-05562a137",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Manager at PriKud Technologies",
+       "about": "",
+       "followers": 0,
+       "connections": 0,
+       "verified": false,
+       "location": "City of Johannesburg, Gauteng, South Africa",
+       "industry": "IT Services and IT Consulting",
+       "experience": [
+        {
+         "position": "Manager",
+         "company": "PriKud Technologies",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=PriKud+Technologies",
+         "start": "",
+         "end": "",
+         "type": "",
+         "location": "",
+         "duration": ""
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "found",
+    "tried": [
+     {
+      "handle": "@privilegechigumo",
+      "error": "Profile isn't available"
+     },
+     {
+      "handle": "@privilege.chigumo",
+      "error": null
+     }
+    ],
+    "profile": {
+     "handle": "@privilege.chigumo",
+     "display_name": "Privilege Tafara",
+     "followers": 30,
+     "following": 25,
+     "posts_count": 0,
+     "is_verified": false,
+     "is_private": true,
+     "biography": "",
+     "url": "https://www.instagram.com/privilege.chigumo/",
+     "avatar": "https://scontent-iad3-2.cdninstagram.com/v/t51.75761-19/503433804_18506592007004878_2876987041633589404_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GEzKAR7OopS6pb9BAJzY_K94HO0nbvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=gmFgdE3c4O4Q7kNvwGMmpYX&_nc_oc=AdpqC9EK26gWrSCiLg75-e1THMiC-oY94zotnBbeFpmEyi8zdQDSJhCvMn0E_f2WC14&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=UGkWW1I7VYLkAEvGcLAyRA&_nc_ss=7a789&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQa8-YWXs4OM3CwNM3_8hWlwwk1rNodLYqp6V5vzQGiS9w&oe=6B39930C",
+     "email": null,
+     "posts": [],
+     "signal": {
+      "label": "strong",
+      "score": 2,
+      "reasons": [
+       "display name matches: tafara",
+       "handle equals email local part"
+      ]
+     }
+    }
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@privilege.chigumo",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 2,
+    "linkedin_candidates": 2,
+    "linkedin_in_country": 2,
+    "max_followers": 30,
+    "flags": {
+     "linkedin": true,
+     "instagram": true,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 8,
+   "name": "Sizwe Talente",
+   "email": "ntombelatalentesizwe@gmail.com",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "country_name": "South Africa",
+   "flag": "🇿🇦",
+   "linkedin": {
+    "candidates": [],
+    "errors": [
+     {
+      "query": "Sizwe Talente",
+      "error": "4XX page - dead page. Looks like this page is off the market."
+     }
+    ]
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@ntombelatalentesizwe",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@ntombelatalentesizwe",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 0,
+    "linkedin_candidates": 0,
+    "linkedin_in_country": 0,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": false,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 9,
+   "name": "Massene SENE",
+   "email": "gaby3900@gmail.com",
+   "city": "sn",
+   "country": "SN",
+   "country_name": "Senegal",
+   "flag": "🇸🇳",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Massene Sene",
+      "location": "Senegal",
+      "experience": "ccis, +1 more",
+      "education": "1 total",
+      "url": "https://sn.linkedin.com/in/massene-sene-18b971b1",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Responsable de production chez Microsoft Power Platform Community",
+       "about": "",
+       "followers": 82,
+       "connections": 75,
+       "verified": false,
+       "location": "Senegal",
+       "industry": "Industrial Machinery Manufacturing",
+       "experience": [
+        {
+         "position": "RESPONSABLE QHSE",
+         "company": "ccis",
+         "company_url": "https://www.linkedin.com/company/ccis/",
+         "start": "Sep 2001",
+         "end": "Present",
+         "type": "",
+         "location": "",
+         "duration": "25 yrs 4 mos"
+        },
+        {
+         "position": "Responsable Controle de qualité",
+         "company": "ccis",
+         "company_url": "https://www.linkedin.com/company/ccis/",
+         "start": "May 2002",
+         "end": "Nov 2026",
+         "type": "",
+         "location": "ccis",
+         "duration": "24 yrs 7 mos"
+        },
+        {
+         "position": "Président directeur général",
+         "company": "EGTPHB",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=EGTPHB",
+         "start": "Apr 2016",
+         "end": "Nov 2026",
+         "type": "",
+         "location": "Senegal",
+         "duration": "10 yrs 8 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "ISG Institut Supérieur de Gestion",
+         "degree": "DUT",
+         "field": "Affaires / gestion, général",
+         "start": "1997",
+         "end": "2000"
+        }
+       ],
+       "skills": [
+        "Audit",
+        "Réglementations de conformité",
+        "Conformité environnementale",
+        "Assurance qualité",
+        "Sécurité du travail",
+        "Activités de fabrication",
+        "QHSE",
+        "Lean manufacturing",
+        "Sécurité au travail",
+        "Amélioration des processus",
+        "Gestion de la construction",
+        "Santé au travail",
+        "Systèmes de gestion de la sécurité",
+        "Hygiène du travail",
+        "Gestion des opérations de fabrication",
+        "Sécurité de la construction",
+        "Hygiène, sécurité, environnement (HSE)",
+        "Sécurité industrielle",
+        "Enquête accidents",
+        "Qualité des produits",
+        "Gestion de la qualité",
+        "Ingénierie de la sécurité",
+        "Amélioration continue",
+        "Contrôle qualité",
+        "Accident du travail"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Massene SENE",
+      "location": "Senegal",
+      "experience": "MATLOGS",
+      "education": "",
+      "url": "https://sn.linkedin.com/in/massene-sene-b40b1b16a",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "General Manager chez MATLOGS",
+       "about": "MATLOGS Massene Transport Logistique est une entreprise de fret maritime fret aérien fret routier et logistique spécialisée dans l'organisation du Transport de bout en bout sans rupture de charge. Grâce a sa couverture mondiale avec une  représentation international.",
+       "followers": 10,
+       "connections": 9,
+       "verified": false,
+       "location": "Senegal",
+       "industry": "Transportation, Logistics, Supply Chain and Storage",
+       "experience": [
+        {
+         "position": "General Manager",
+         "company": "MATLOGS",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=MATLOGS",
+         "start": "",
+         "end": "",
+         "type": "",
+         "location": "",
+         "duration": ""
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Massene Sene",
+      "location": "Senegal",
+      "experience": "education",
+      "education": "",
+      "url": "https://sn.linkedin.com/in/massene-sene-b4b2096b",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 2,
+       "connections": 2,
+       "verified": false,
+       "location": "Senegal",
+       "industry": "",
+       "experience": [
+        {
+         "position": "proffesseur de mathématiques _sécurité informatique",
+         "company": "education",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=education",
+         "start": "2008",
+         "end": "2013",
+         "type": "",
+         "location": "",
+         "duration": "5 yrs"
+        }
+       ],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Papa Waly Massene SENE",
+      "location": "Pikine",
+      "experience": "LOGSEN LOGISTICIENS DU SENEGAL , +13 more",
+      "education": "5 total",
+      "url": "https://sn.linkedin.com/in/papa-waly-massene-sene-438a7a46",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "Supply Chain Manager",
+       "about": "Je suis un professionnel de la Supply Chain, du Transport et de la Logistique totalisant 15 années d'expérience dans la gestion des opérations logistiques, des approvisionnements, des importations, des transports, des entrepôts et de la gestion de flotte.\nTitulaire d'une Licence Professionnelle en Transport et Logistique, d'un Diplôme Supérieur de Management, d'un Master en Logistics and Transport ainsi que d'une certification en Logistique Humanitaire, je possède une expertise reconnue dans le pilotage de la chaîne d'approvisionnement, l'optimisation des flux physiques et informationnels ainsi que le management des équipes opérationnelles.\nAu cours de mon parcours, j'ai occupé des postes stratégiques au sein d'entreprises de transport, de transit, de shipping, de logistique internationale et de gestion de projets. Mon expérience m a permis de développer une parfaite maîtrise des opérati",
+       "followers": 6149,
+       "connections": 5288,
+       "verified": true,
+       "location": "Pikine, Dakar Region, Senegal",
+       "industry": "",
+       "experience": [
+        {
+         "position": "Président",
+         "company": "LOGSEN LOGISTICIENS DU SENEGAL",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=LOGSEN+LOGISTICIENS+DU+SENEGAL+",
+         "start": "Mar 2018",
+         "end": "Present",
+         "type": "Self-employed",
+         "location": "Dakar, Senegal",
+         "duration": "8 yrs 10 mos"
+        },
+        {
+         "position": "Gestionnaire logistique",
+         "company": "Ellipse Projects SAS",
+         "company_url": "https://www.linkedin.com/company/ellipsegroup/",
+         "start": "May 2023",
+         "end": "Jan 2026",
+         "type": "Contract",
+         "location": "Arrondissement des Almadies, Dakar Region, Senegal",
+         "duration": "2 yrs 9 mos"
+        },
+        {
+         "position": "Sous directeur SHIPPING",
+         "company": "Greenroad Transportation Logistics LLC",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Greenroad+Transportation+Logistics+LLC",
+         "start": "Dec 2020",
+         "end": "Apr 2022",
+         "type": "Contract",
+         "location": "Dakar Region, Senegal",
+         "duration": "1 yr 5 mos"
+        },
+        {
+         "position": "General Manager Logistics",
+         "company": "MATLOGS",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=MATLOGS",
+         "start": "Aug 2018",
+         "end": "Dec 2020",
+         "type": "",
+         "location": "Dakar",
+         "duration": "2 yrs 5 mos"
+        },
+        {
+         "position": "Directeur général",
+         "company": "MATLOGS",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=MATLOGS",
+         "start": "Aug 2018",
+         "end": "Dec 2020",
+         "type": "",
+         "location": "Dakar",
+         "duration": "2 yrs 5 mos"
+        },
+        {
+         "position": "LIBRE DE TOUT ENGAGEMENT",
+         "company": "FREE LANCE LOGISTIQUE ET TRANSPORT",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=FREE+LANCE+LOGISTIQUE+ET+TRANSPORT",
+         "start": "Nov 2017",
+         "end": "Aug 2018",
+         "type": "Freelance",
+         "location": "",
+         "duration": "10 mos"
+        },
+        {
+         "position": "Responsable des flottes",
+         "company": "Izycab",
+         "company_url": "https://www.linkedin.com/company/izycab/",
+         "start": "Jul 2017",
+         "end": "Nov 2017",
+         "type": "Part-time",
+         "location": "Dakar Region, Senegal",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Assistant responsable entrepôt",
+         "company": "Damco",
+         "company_url": "https://www.linkedin.com/company/maersk-group/",
+         "start": "Feb 2017",
+         "end": "Jul 2017",
+         "type": "",
+         "location": "Dakar, Senegal",
+         "duration": "6 mos"
+        },
+        {
+         "position": "Agent transit",
+         "company": "TRANSLOG SARL",
+         "company_url": "https://www.linkedin.com/company/translog-s-a-/",
+         "start": "Jan 2014",
+         "end": "Jul 2015",
+         "type": "",
+         "location": "",
+         "duration": "1 yr 7 mos"
+        },
+        {
+         "position": "Expert maritime au CESAC",
+         "company": "CESAC cabinet de surveillance , d'expertise et de conseil",
+         "company_url": "",
+         "start": "Jun 2013",
+         "end": "Oct 2013",
+         "type": "",
+         "location": "Dakar",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Sécurité et mouvement des trains",
+         "company": "PTB-SA",
+         "company_url": "",
+         "start": "Feb 2013",
+         "end": "May 2013",
+         "type": "",
+         "location": "DAKAR",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Agent suivi expédition",
+         "company": "ICS PORT",
+         "company_url": "",
+         "start": "Oct 2012",
+         "end": "Dec 2012",
+         "type": "",
+         "location": "DAKAR",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Stagiaire",
+         "company": "ICS PORT",
+         "company_url": "",
+         "start": "Sep 2012",
+         "end": "Nov 2012",
+         "type": "",
+         "location": "",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Stagiaire",
+         "company": "SENEGAL HANDLING SERVICES",
+         "company_url": "",
+         "start": "Jul 2010",
+         "end": "Sep 2010",
+         "type": "",
+         "location": "Dakar YOFF route de l'Aeroport",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Agent contrôleur d'Acces",
+         "company": "LIAISON MARITIME DAKAR GOREE",
+         "company_url": "",
+         "start": "Apr 2010",
+         "end": "Jun 2010",
+         "type": "",
+         "location": "DAKAR",
+         "duration": "3 mos"
+        },
+        {
+         "position": "Agent d'exploitation",
+         "company": "DAKAR DEM DIKK",
+         "company_url": "",
+         "start": "Mar 2010",
+         "end": "Apr 2010",
+         "type": "",
+         "location": "Dakar",
+         "duration": "2 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "IMAN",
+         "degree": "Master professionnel",
+         "field": "Gestion logistique, des matériaux et de la chaîne d'approvisionnement",
+         "start": "May 2021",
+         "end": "Feb 2022"
+        },
+        {
+         "school": "UNICEF",
+         "degree": "Certificat de spécialisation (CS) de niveau 5",
+         "field": "Logistique Humanitaire",
+         "start": "2020",
+         "end": "2020"
+        },
+        {
+         "school": "PSE-J",
+         "degree": "Diplôme Supérieur de Management ",
+         "field": "Gestion des Entreprises de Transport Logistique ",
+         "start": "2016",
+         "end": "2017"
+        },
+        {
+         "school": "ESUP DAKAR",
+         "degree": "Licence",
+         "field": "Transport Logistique",
+         "start": "2010",
+         "end": "2011"
+        },
+        {
+         "school": "ESUP DAKAR",
+         "degree": "DTS",
+         "field": "TRANSPORT LOGISTIQUE",
+         "start": "2009",
+         "end": "2010"
+        },
+        {
+         "school": "ESUP DAKAR",
+         "degree": "BTS diplôme d'ETAT",
+         "field": "Transport Logistique",
+         "start": "2009",
+         "end": "2010"
+        },
+        {
+         "school": "UCAD",
+         "degree": "DEUG",
+         "field": "SCIENCES JURDIQUES",
+         "start": "2008",
+         "end": "2009"
+        }
+       ],
+       "skills": [
+        "Gestion des marchandises",
+        "Gestion de la distribution",
+        "Opérations de livraison",
+        "Distribution",
+        "Opérations d’approvisionnement",
+        "Instructions de travail",
+        "Minutieux",
+        "Emballage",
+        "Sens de l’organisation",
+        "Développement de procédures opérationnelles normalisées (SOP)",
+        "Bons de commande",
+        "Opérations aériennes",
+        "Gestion quotidienne d’une entreprise",
+        "Actions correctives",
+        "Recrutement",
+        "Logistique des importations",
+        "Exportation",
+        "Gestion des conflits",
+        "Approvisionnement",
+        "Courtage de fret",
+        "Gestion des stocks",
+        "Gestion de Parc",
+        "Amélioration des processus",
+        "Développement de nouvelles affaires",
+        "Gestion des flottes",
+        "Activités d'import/export",
+        "Négociations stratégiques",
+        "Logistique de distribution",
+        "Transportation",
+        "Warehousing",
+        "Logistics",
+        "Operations Management",
+        "Purchasing",
+        "Sécurite et mouvement des trains au PTB-SA",
+        "Expert maritime",
+        "Microsoft Office",
+        "Microsoft Excel",
+        "Microsoft Word",
+        "IMAT",
+        "Logistique"
+       ],
+       "certifications": [
+        {
+         "title": "Logistique Humanitaire",
+         "issuer": "UNICEF",
+         "issued": "Nov 2020"
+        },
+        {
+         "title": "MOOC GESTION DE PROJET",
+         "issuer": "United Latino Students Association",
+         "issued": ""
+        }
+       ],
+       "languages": [
+        {
+         "name": "Anglais",
+         "level": "Limited working proficiency"
+        },
+        {
+         "name": "Français",
+         "level": "Full professional proficiency"
+        },
+        {
+         "name": "Wolof",
+         "level": ""
+        }
+       ]
+      }
+     },
+     {
+      "name": "Massene Sene",
+      "location": "Henrico, VA",
+      "experience": "Pinnacle Senior Living, +8 more",
+      "education": "3 total",
+      "url": "https://www.linkedin.com/in/massene-sene-099534218",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 47,
+       "connections": 46,
+       "verified": false,
+       "location": "Henrico, Virginia, United States",
+       "industry": "Hospitals and Health Care",
+       "experience": [
+        {
+         "position": "Concierge",
+         "company": "Pinnacle Senior Living",
+         "company_url": "https://www.linkedin.com/company/pinnacle-senior-living/",
+         "start": "Dec 2021",
+         "end": "Present",
+         "type": "Part-time",
+         "location": "United States",
+         "duration": "5 yrs 1 mo"
+        },
+        {
+         "position": "Concierge",
+         "company": "Pinnacle Senior Living",
+         "company_url": "https://www.linkedin.com/company/pinnacle-senior-living/",
+         "start": "Dec 2021",
+         "end": "Present",
+         "type": "Part-time",
+         "location": "United States",
+         "duration": "5 yrs 1 mo"
+        },
+        {
+         "position": "Concierge",
+         "company": "Pinnacle Retirement Community",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Pinnacle+Retirement+Community",
+         "start": "Dec 2021",
+         "end": "Present",
+         "type": "",
+         "location": "",
+         "duration": "5 yrs 1 mo"
+        },
+        {
+         "position": "Lead Concierge",
+         "company": "Freelancer",
+         "company_url": "https://www.linkedin.com/company/18823914/",
+         "start": "May 2021",
+         "end": "May 2024",
+         "type": "",
+         "location": "",
+         "duration": "3 yrs 1 mo"
+        },
+        {
+         "position": "Concierge",
+         "company": "Collier Property Management",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Collier+Property+Management",
+         "start": "May 2021",
+         "end": "Jun 2022",
+         "type": "",
+         "location": "",
+         "duration": "1 yr 2 mos"
+        },
+        {
+         "position": "Lead Concierge",
+         "company": "Washington Property Company",
+         "company_url": "https://www.linkedin.com/company/wpc-management-llc/",
+         "start": "Jan 2021",
+         "end": "May 2021",
+         "type": "",
+         "location": "",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Leasing Agent",
+         "company": "KETTLER",
+         "company_url": "https://www.linkedin.com/company/kettlerliving/",
+         "start": "Dec 2013",
+         "end": "Jan 2021",
+         "type": "",
+         "location": "",
+         "duration": "7 yrs 2 mos"
+        },
+        {
+         "position": "Concierge",
+         "company": "The Gramercy at Metropolitan Park",
+         "company_url": "",
+         "start": "Sep 2013",
+         "end": "Dec 2013",
+         "type": "",
+         "location": "",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Lead Concierge",
+         "company": "Integrity First Inc.",
+         "company_url": "",
+         "start": "Feb 2013",
+         "end": "Dec 2013",
+         "type": "",
+         "location": "",
+         "duration": "11 mos"
+        },
+        {
+         "position": "Concierge",
+         "company": "Gaylord National Resort & Convention Center",
+         "company_url": "",
+         "start": "Sep 2009",
+         "end": "Apr 2010",
+         "type": "",
+         "location": "",
+         "duration": "8 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Baltimore City Community College",
+         "degree": "Certificate in Business Management / Supervision-Leadership",
+         "field": "",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Giant store Aix en Provence",
+         "degree": "",
+         "field": "Linguistics",
+         "start": "",
+         "end": ""
+        },
+        {
+         "school": "Université Cheikh Anta Diop de Dakar (UCAD)",
+         "degree": "Bachelor of Science",
+         "field": "",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "High Level Of Accuracy",
+        "Orientation Programs",
+        "Certified Lead Renovator",
+        "Business Management Training",
+        "English",
+        "Emergency Response to Terrorism",
+        "Entrepreneurship Education",
+        "Spanish-speaking",
+        "Business Systems Analysis",
+        "Greeting Customers",
+        "Work Very Well with Others",
+        "Italian to French",
+        "German to English",
+        "Tourism",
+        "Convention Centers",
+        "Managing Meetings",
+        "Translation",
+        "HR Management",
+        "Handyman Services",
+        "Property Marketing",
+        "Guest Services",
+        "Hotel Booking",
+        "Working with Tenants",
+        "Travel and Tourism",
+        "Reservations",
+        "Visitor Attractions",
+        "Hospitality Industry",
+        "Service Orientation (Social)",
+        "Emergency Situations",
+        "Announcements",
+        "Interpersonal Skills",
+        "Collaborative Problem Solving",
+        "Critical Thinking",
+        "Intercultural Communication",
+        "Client Relations",
+        "Customer Service Operations",
+        "Customer Service Management",
+        "Customer Satisfaction",
+        "Luxury",
+        "Writing"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "found",
+    "tried": [
+     {
+      "handle": "@gaby3900",
+      "error": null
+     }
+    ],
+    "profile": {
+     "handle": "@gaby3900",
+     "display_name": "",
+     "followers": 141,
+     "following": 199,
+     "posts_count": 2,
+     "is_verified": false,
+     "is_private": false,
+     "biography": "",
+     "url": "https://www.instagram.com/gaby3900/",
+     "avatar": "https://scontent-phl2-1.cdninstagram.com/v/t51.2885-19/11055420_656385597838184_2100166720_a.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GDyxqABoE2Wu_lQCAEAALn0AAAAAYUULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=CbUbXAgID8QQ7kNvwFW7NPc&_nc_oc=AdpJaQhzBxbYBtGEGtlZkMvk7oluEHRMNEwCvtlNWfrBUqBlLE2Soti8uLH2DAjO5Ao&_nc_zt=24&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_ss=7ab8c&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQbClONPhiBFZDU2MqJ_1Xrl9sgi6RQMyDLUNI2v1fn_FA&oe=6B3984E3",
+     "email": null,
+     "posts": [
+      {
+       "caption": "Vivo pra ser feliz nao perfeita",
+       "datetime": "2015-04-01T00:00:00.000Z",
+       "content_type": "Image",
+       "hashtags": [],
+       "url": "https://www.instagram.com/p/088c6DFAmR"
+      },
+      {
+       "caption": "a vida me ensinou a nunca desistir nem ganha nem perde mais procura evoluir:)\nboom diia *_*",
+       "datetime": "2015-03-24T00:00:00.000Z",
+       "content_type": "Image",
+       "hashtags": [],
+       "url": "https://www.instagram.com/p/0m5wkJFAuB"
+      }
+     ],
+     "signal": {
+      "label": "plausible",
+      "score": 1,
+      "reasons": [
+       "handle equals email local part"
+      ]
+     }
+    }
+   },
+   "twitter": {
+    "status": "found",
+    "tried": [
+     {
+      "handle": "@gaby3900",
+      "error": null
+     }
+    ],
+    "profile": {
+     "handle": "@gaby3900",
+     "display_name": "gabriela chavez",
+     "followers": 1,
+     "following": 19,
+     "posts_count": 1,
+     "is_verified": false,
+     "location": "",
+     "biography": "",
+     "date_joined": "2009-09-03T03:14:21.000Z",
+     "external_link": "",
+     "url": "https://x.com/gaby3900",
+     "avatar": "https://pbs.twimg.com/profile_images/395775370/Waterfall_normal.jpg",
+     "banner": null,
+     "posts": [],
+     "signal": {
+      "label": "plausible",
+      "score": 1,
+      "reasons": [
+       "handle equals email local part"
+      ]
+     }
+    }
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 3,
+    "linkedin_candidates": 5,
+    "linkedin_in_country": 4,
+    "max_followers": 141,
+    "flags": {
+     "linkedin": true,
+     "instagram": true,
+     "twitter": true,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 10,
+   "name": "Zakari Osman Ajanako",
+   "email": "zakariajanako@gmail.com",
+   "city": "ACCRA",
+   "country": "GH",
+   "country_name": "Ghana",
+   "flag": "🇬🇭",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Zakari Ajanako",
+      "location": "Ghana",
+      "experience": "",
+      "education": "",
+      "url": "https://www.linkedin.com/pub/dir",
+      "in_country": true,
+      "directory_only": true,
+      "apify": null
+     }
+    ],
+    "errors": [
+     {
+      "query": "Zakari Osman Ajanako",
+      "error": "4XX page - dead page. Looks like this page is off the market."
+     }
+    ]
+   },
+   "instagram": {
+    "status": "found",
+    "tried": [
+     {
+      "handle": "@zakariajanako",
+      "error": null
+     }
+    ],
+    "profile": {
+     "handle": "@zakariajanako",
+     "display_name": "Zakari Ajanako",
+     "followers": 1,
+     "following": 7,
+     "posts_count": 0,
+     "is_verified": false,
+     "is_private": false,
+     "biography": "",
+     "url": "https://www.instagram.com/zakariajanako/",
+     "avatar": "https://scontent-lga3-3.cdninstagram.com/v/t51.89012-19/573323465_1219825463302212_7278921664109726296_n.png?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=YW5vbnltb3VzX3Byb2ZpbGVfcGlj.3-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=XPtkXzadnKMQ7kNvwEGppN8&_nc_oc=Adqxhhwsp_Bzr_RS3cFws8ni6G8LfDgivzKhcTRdGiQNmCOQP4YOFnuHVB74pE_WR1E&_nc_zt=24&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=UwmoOpDgm_A62nXYaz6wcA&_nc_ss=7a789&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQYE77Xs0u2AqZpkYjFD1U7g9jKTHzxla7AJm9Nvtm87FA&oe=6B397119",
+     "email": null,
+     "posts": [],
+     "signal": {
+      "label": "strong",
+      "score": 3,
+      "reasons": [
+       "display name matches: ajanako, zakari",
+       "handle equals email local part"
+      ]
+     }
+    }
+   },
+   "twitter": {
+    "status": "found",
+    "tried": [
+     {
+      "handle": "@zakariajanako",
+      "error": null
+     }
+    ],
+    "profile": {
+     "handle": "@ZakariAjanako",
+     "display_name": "Zakari Ajanako",
+     "followers": 0,
+     "following": 63,
+     "posts_count": 10,
+     "is_verified": false,
+     "location": "",
+     "biography": "",
+     "date_joined": "2022-04-06T15:46:48.000Z",
+     "external_link": "",
+     "url": "https://x.com/ZakariAjanako",
+     "avatar": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+     "banner": null,
+     "posts": [],
+     "signal": {
+      "label": "strong",
+      "score": 3,
+      "reasons": [
+       "display name matches: ajanako, zakari",
+       "handle equals email local part"
+      ]
+     }
+    }
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 3,
+    "linkedin_candidates": 1,
+    "linkedin_in_country": 1,
+    "max_followers": 1,
+    "flags": {
+     "linkedin": true,
+     "instagram": true,
+     "twitter": true,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 11,
+   "name": "Dotse Ahiadu",
+   "email": "dotseyahiadu84@gmail.com",
+   "city": "Accra",
+   "country": "GH",
+   "country_name": "Ghana",
+   "flag": "🇬🇭",
+   "linkedin": {
+    "candidates": [],
+    "errors": [
+     {
+      "query": "Dotse Ahiadu",
+      "error": "4XX page - dead page. Looks like this page is off the market."
+     }
+    ]
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@dotseyahiadu84",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@dotseyahiadu84",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 0,
+    "linkedin_candidates": 0,
+    "linkedin_in_country": 0,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": false,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 12,
+   "name": "Jamal Ali",
+   "email": "jvdgg94@gmail.com",
+   "city": "rayyan",
+   "country": "QA",
+   "country_name": "Qatar",
+   "flag": "🇶🇦",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Jamal A.",
+      "location": "Лондон",
+      "experience": "UK Home Office и еще 4",
+      "education": "Всего: 1",
+      "url": "https://uk.linkedin.com/in/jamal-a-63a7473b",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Head of Migration AI and eVisas Policy",
+       "about": "Enthusiastic and ambitious public policy professional with over 10 years’ experience of working in Central Government. Currently a senior policy and public affairs manager where I am responsible for representing the Home Office and delivering its position and objectives.\n\nHighly motivated, flexible and comfortable with working in ambiguous environments. A thought leader in public affairs and policy development, with the ability to think creatively to solve problems. Developed, implemented and led the public affairs strategy for the landmark Fire Safety Act 2021. \n\nExperienced in advising and influencing Government Ministers and Senior Civil Servants. Possesses an in-depth understanding of how Government and Parliament works and the policy making process. \n\nOver 5 years’ experience of working on EU legislation and international relations. Confident in building and harnessing relationships",
+       "followers": 368,
+       "connections": 364,
+       "verified": false,
+       "location": "London, England, United Kingdom",
+       "industry": "Government Administration",
+       "experience": [
+        {
+         "position": "Head of Migration AI and eVisas Policy",
+         "company": "UK Home Office",
+         "company_url": "https://www.linkedin.com/company/uk-home-office/",
+         "start": "Jun 2026",
+         "end": "Present",
+         "type": "",
+         "location": "London Area, United Kingdom",
+         "duration": "7 mos"
+        },
+        {
+         "position": "Head of Briefing - Migration and Borders Group",
+         "company": "UK Home Office",
+         "company_url": "https://www.linkedin.com/company/uk-home-office/",
+         "start": "Apr 2023",
+         "end": "Jun 2026",
+         "type": "Full-time",
+         "location": "Greater London, England, United Kingdom",
+         "duration": "3 yrs 3 mos"
+        },
+        {
+         "position": "Senior Policy Manager (Fire Safety and Modern Slavery) - Home Office",
+         "company": "UK Home Office",
+         "company_url": "https://www.linkedin.com/company/uk-home-office/",
+         "start": "Nov 2018",
+         "end": "Apr 2023",
+         "type": "Full-time",
+         "location": "London Area, United Kingdom",
+         "duration": "4 yrs 6 mos"
+        },
+        {
+         "position": "Corporate Governance Team Leader",
+         "company": "HM Revenue & Customs",
+         "company_url": "https://www.linkedin.com/company/hmrc/",
+         "start": "Nov 2017",
+         "end": "Oct 2018",
+         "type": "",
+         "location": "London Area, United Kingdom",
+         "duration": "1 yr"
+        },
+        {
+         "position": "Senior Policy Manager - Prison Reform",
+         "company": "Ministry of Justice UK",
+         "company_url": "https://www.linkedin.com/company/uk-ministry-of-justice/",
+         "start": "May 2016",
+         "end": "Oct 2017",
+         "type": "Full-time",
+         "location": "Greater London, England, United Kingdom",
+         "duration": "1 yr 6 mos"
+        },
+        {
+         "position": "Senior Policy Advisor - EMEA",
+         "company": "Ministry of Justice UK",
+         "company_url": "https://www.linkedin.com/company/uk-ministry-of-justice/",
+         "start": "Apr 2014",
+         "end": "Apr 2016",
+         "type": "",
+         "location": "",
+         "duration": "2 yrs 1 mo"
+        },
+        {
+         "position": "Senior Policy Advisor - Personal Tax",
+         "company": "HM Revenue & Customs",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=HM+Revenue+%26+Customs",
+         "start": "Sep 2012",
+         "end": "Apr 2014",
+         "type": "Full-time",
+         "location": "Greater London, England, United Kingdom",
+         "duration": "1 yr 8 mos"
+        },
+        {
+         "position": "Policy Adviser - EMEA",
+         "company": "Ministry of Justice",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Ministry+of+Justice",
+         "start": "Aug 2009",
+         "end": "Aug 2012",
+         "type": "Full-time",
+         "location": "Greater London, England, United Kingdom",
+         "duration": "3 yrs 1 mo"
+        },
+        {
+         "position": "Senior Fundraising and Media Relations Officer",
+         "company": "British Stammering Association",
+         "company_url": "",
+         "start": "May 2007",
+         "end": "Aug 2009",
+         "type": "Full-time",
+         "location": "",
+         "duration": "2 yrs 4 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Queen Mary, U. of London",
+         "degree": "Bachelor of Arts (BA)",
+         "field": "Geography",
+         "start": "2003",
+         "end": "2006"
+        }
+       ],
+       "skills": [
+        "Strategic Communications",
+        "Report Writing",
+        "Problem Management",
+        "Political Communication",
+        "Diversity & Inclusion",
+        "Politics",
+        "Research",
+        "Public Affairs",
+        "Policy",
+        "Stakeholder Engagement",
+        "Stakeholder Management",
+        "Policy Analysis",
+        "Public Sector",
+        "Strategic Planning",
+        "Public Relations",
+        "Media Relations",
+        "Customer Service",
+        "International Relations",
+        "Public Policy",
+        "Negotiation",
+        "Strategy",
+        "Leadership",
+        "Management",
+        "Corporate Governance",
+        "Project Management",
+        "Legal Research",
+        "Legal Writing",
+        "Legal Advice",
+        "Criminal justice",
+        "Cross-functional Team Leadership",
+        "Organizational Leadership",
+        "Change Management",
+        "IT Strategy",
+        "IT Governance",
+        "Public Speaking"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Jamal Ali",
+      "location": "Агломерация Куала-Лумпура",
+      "experience": "",
+      "education": "",
+      "url": "https://my.linkedin.com/in/jamalali8",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Managing Director, MN Solutions | Bridging Business, Technology & AI to Turn Strategy into Results",
+       "about": "I lead MN Solutions, an enterprise technology company in Kuala Lumpur that helps organisations turn technology into measurable business results.\n\nWhat we offer:\n• Six AI products of our own: MN Studio (AI video ads from one photo), EKIP – Enterprise Knowledge Intelligence Platform (sourced answers from company files), SalamAI (live speech translation), Saloma AI (AI voice agents for calls), MataAI (camera alerts from plain-English rules) and OnIT (AI-powered business operations)\n• AI and digital advisory: AI adoption strategy, enterprise architecture and integration\n• Application modernisation: extending and connecting the systems you already rely on\n• Managed delivery: Staff Augmentation, Managed Capacity or full Managed Delivery with agreed KPIs\n\nWe start from the business problem, introduce AI only where it adds real value, and stay accountable for delivery.\n\nMy background is two and ",
+       "followers": 1394,
+       "connections": 1344,
+       "verified": true,
+       "location": "Greater Kuala Lumpur",
+       "industry": "Software Development",
+       "experience": [
+        {
+         "position": "Managing Director",
+         "company": "MN Solutions Sdn Bhd",
+         "company_url": "https://www.linkedin.com/company/mnssb/",
+         "start": "Nov 2026",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Kuala Lumpur City",
+         "duration": "2 mos"
+        },
+        {
+         "position": "VP of Engineering",
+         "company": "codeme.pro",
+         "company_url": "https://www.linkedin.com/company/codeme-pro-sdn-bhd/",
+         "start": "Jun 2023",
+         "end": "Oct 2026",
+         "type": "Full-time",
+         "location": "Cyberjaya",
+         "duration": "3 yrs 5 mos"
+        },
+        {
+         "position": "SW Director",
+         "company": "Ipsos",
+         "company_url": "https://www.linkedin.com/company/ipsos/",
+         "start": "Feb 2020",
+         "end": "Feb 2023",
+         "type": "Full-time",
+         "location": "Federal Territory of Kuala Lumpur, Malaysia",
+         "duration": "3 yrs 1 mo"
+        },
+        {
+         "position": "Technical Director",
+         "company": "MSP HITECT (M) SDN. BHD.",
+         "company_url": "https://www.linkedin.com/company/msp-hitect-m-sdn-bhd-/",
+         "start": "Jul 2016",
+         "end": "Jan 2020",
+         "type": "Full-time",
+         "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+         "duration": "3 yrs 7 mos"
+        },
+        {
+         "position": "Technical Head",
+         "company": "Potentiate",
+         "company_url": "https://www.linkedin.com/company/platform1cx/",
+         "start": "Jan 2014",
+         "end": "Jun 2016",
+         "type": "Full-time",
+         "location": "Selangor, Malaysia",
+         "duration": "2 yrs 6 mos"
+        },
+        {
+         "position": "Lead Technical Specialist",
+         "company": "Dagang NeXchange Berhad (“DNeX”)",
+         "company_url": "https://www.linkedin.com/company/dnex-malaysia/",
+         "start": "Feb 2012",
+         "end": "Dec 2013",
+         "type": "Full-time",
+         "location": "Selangor, Malaysia",
+         "duration": "1 yr 11 mos"
+        },
+        {
+         "position": "Chief Solutions Architect",
+         "company": "Infraaset Solutions Sdn Bhd",
+         "company_url": "",
+         "start": "Nov 2009",
+         "end": "Nov 2011",
+         "type": "Full-time",
+         "location": "Malaysia",
+         "duration": "2 yrs 1 mo"
+        },
+        {
+         "position": "Product Manager",
+         "company": "CWorks",
+         "company_url": "https://www.linkedin.com/company/cworks-cmms/",
+         "start": "May 2003",
+         "end": "Nov 2009",
+         "type": "Full-time",
+         "location": "Selangor, Malaysia",
+         "duration": "6 yrs 7 mos"
+        },
+        {
+         "position": "Senior Programmer",
+         "company": "EMO Book Services Sdn Bhd",
+         "company_url": "https://www.linkedin.com/company/emo-book-services-sdn-bhd/",
+         "start": "Oct 2001",
+         "end": "May 2003",
+         "type": "Full-time",
+         "location": "Malaysia",
+         "duration": "1 yr 8 mos"
+        },
+        {
+         "position": "Programmer",
+         "company": "Global Infonet Sdn Bhd",
+         "company_url": "",
+         "start": "Jan 2000",
+         "end": "Oct 2001",
+         "type": "Full-time",
+         "location": "Malaysia",
+         "duration": "1 yr 10 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "University of Derby",
+         "degree": "Master of Business Administration (MBA)",
+         "field": "Finance, General",
+         "start": "2011",
+         "end": "2013"
+        },
+        {
+         "school": "University of Staffordshire",
+         "degree": "Bsc",
+         "field": "Computing",
+         "start": "2003",
+         "end": "2005"
+        }
+       ],
+       "skills": [
+        "Enterprise Manager",
+        "Director level",
+        "Management Professional",
+        "Reactive Programming",
+        "Sales",
+        "Software Development Life Cycle (SDLC)",
+        "Agile Methodologies & Scrum",
+        "Quality Assurance (QA) and Software Testing",
+        "Cloud Computing (AWS, Azure, or GCP)",
+        "Data Analytics & Real-Time Reporting",
+        "Strategic Leadership",
+        "Cross-Functional Collaboration",
+        "Team Building & Development",
+        "Technical Strategy Development",
+        "Operational Excellence",
+        "Enterprise Software Integration",
+        "Automation & Process Optimization",
+        "System Architecture & Design",
+        "Team Building",
+        "Business Strategy",
+        "Performance Management",
+        "People Management",
+        "Software Project Management",
+        "Integration",
+        "Software Development",
+        "Microsoft SQL Server",
+        "Project Management",
+        "SQL",
+        "Requirements Analysis",
+        "Business Analysis",
+        "Cloud Computing",
+        "Business Process Re-engineering",
+        "Asset Management",
+        ".NET",
+        "Visual Basic",
+        "Team Management",
+        "Agile",
+        "Documentation",
+        "Java",
+        "Scrum"
+       ],
+       "certifications": [
+        {
+         "title": "Associate Reactive Developer (OutSystems 11)",
+         "issuer": "OutSystems",
+         "issued": "Nov 2024"
+        },
+        {
+         "title": "Associate Sales For OutSystem",
+         "issuer": "OutSystems",
+         "issued": "Nov 2024"
+        }
+       ],
+       "languages": [
+        {
+         "name": "English",
+         "level": ""
+        },
+        {
+         "name": "Malay",
+         "level": ""
+        },
+        {
+         "name": "Tamil",
+         "level": ""
+        }
+       ]
+      }
+     },
+     {
+      "name": "Jamal Ali",
+      "location": "Лестер",
+      "experience": "PwC UK и еще 6",
+      "education": "Всего: 3",
+      "url": "https://uk.linkedin.com/in/jamal-ali-0b7b5682",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Manager | Cloud and Data Transformation at PwC UK",
+       "about": "Results-driven, hands-on Managing Consultant with experience as a Senior Business Analyst and ERP SME. Having experience in technology advisory, business process improvement and delivering complex transformation projects across a variety of industries and functions including Finance, HR and Manufacturing. Experienced in delivering end-to-end system transformation projects from ideation and design to deployment and managing change",
+       "followers": 900,
+       "connections": 901,
+       "verified": true,
+       "location": "Leicester, England, United Kingdom",
+       "industry": "IT Services and IT Consulting",
+       "experience": [
+        {
+         "position": "Manager",
+         "company": "PwC UK",
+         "company_url": "https://www.linkedin.com/company/pwc-uk/",
+         "start": "Jan 2025",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Birmingham, England, United Kingdom",
+         "duration": "2 yrs"
+        },
+        {
+         "position": "Business Consulting Manager",
+         "company": "Grant Thornton UK LLP",
+         "company_url": "https://www.linkedin.com/company/grant-thornton-uk/",
+         "start": "Apr 2022",
+         "end": "Jan 2025",
+         "type": "Full-time",
+         "location": "London, England, United Kingdom",
+         "duration": "2 yrs 10 mos"
+        },
+        {
+         "position": "Business Analyst",
+         "company": "Capgemini",
+         "company_url": "https://www.linkedin.com/company/capgemini/",
+         "start": "Aug 2021",
+         "end": "Apr 2022",
+         "type": "Full-time",
+         "location": "London Area, United Kingdom",
+         "duration": "9 mos"
+        },
+        {
+         "position": "Business System Analyst",
+         "company": "NEOM",
+         "company_url": "https://www.linkedin.com/company/discoverneom/",
+         "start": "Mar 2021",
+         "end": "Aug 2021",
+         "type": "Contract",
+         "location": "London, England, United Kingdom",
+         "duration": "6 mos"
+        },
+        {
+         "position": "Senior Business Consultant",
+         "company": "NTT DATA UK",
+         "company_url": "https://www.linkedin.com/company/ntt-data-europe-latam/",
+         "start": "Nov 2020",
+         "end": "Mar 2021",
+         "type": "Full-time",
+         "location": "London, England, United Kingdom",
+         "duration": "5 mos"
+        },
+        {
+         "position": "Business Consultant | Intelligent Automation",
+         "company": "NTT DATA UK",
+         "company_url": "https://www.linkedin.com/company/ntt-data-europe-latam/",
+         "start": "May 2018",
+         "end": "Nov 2020",
+         "type": "",
+         "location": "London, United Kingdom",
+         "duration": "2 yrs 7 mos"
+        },
+        {
+         "position": "Business Consultant",
+         "company": "FDM Group",
+         "company_url": "https://www.linkedin.com/company/fdm-group/",
+         "start": "Sep 2015",
+         "end": "Apr 2018",
+         "type": "",
+         "location": "London, United Kingdom",
+         "duration": "2 yrs 8 mos"
+        },
+        {
+         "position": "Business Analyst",
+         "company": "HM Land Registry",
+         "company_url": "https://www.linkedin.com/company/land-registry/",
+         "start": "Jan 2016",
+         "end": "Mar 2018",
+         "type": "",
+         "location": "Croydon, United Kingdom",
+         "duration": "2 yrs 3 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "University of Hertfordshire",
+         "degree": "Master's degree",
+         "field": "Business Analysis and Consultancy",
+         "start": "2014",
+         "end": "2015"
+        },
+        {
+         "school": "University of Greenwich",
+         "degree": "Bachelor's degree",
+         "field": "Business Information System",
+         "start": "2011",
+         "end": "2014"
+        },
+        {
+         "school": "Heathland school",
+         "degree": "",
+         "field": "",
+         "start": "2006",
+         "end": "2011"
+        }
+       ],
+       "skills": [
+        "Requirements Gathering",
+        "Business Requirements",
+        "Technical Requirements Gathering",
+        "Problem Solving",
+        "Communication",
+        "NetSuite",
+        "Scrum",
+        "product owner",
+        "Sprint Backlog",
+        "Backlog Management",
+        "Acceptance Testing",
+        "Voice of the Customer",
+        "Process Mining",
+        "Business Process Management",
+        "Business Case",
+        "Systems Analysis",
+        "Use Case Analysis",
+        "Class Diagrams",
+        "BPMN",
+        "Business Process Design",
+        "User Stories",
+        "IT Business Analysis",
+        "Digital Transformation",
+        "Jira",
+        "User Acceptance Testing",
+        "Non-Functional Requirements",
+        "Non-functional Testing",
+        "Business Process Improvement",
+        "Enterprise Resource Planning (ERP)",
+        "ERP Implementations",
+        "Requirements Engineering",
+        "Change Management",
+        "Proposal Writing",
+        "SQL",
+        "Microsoft Office",
+        "C++",
+        "Customer Service",
+        "Management",
+        "Microsoft Excel",
+        "Project Management"
+       ],
+       "certifications": [
+        {
+         "title": "The Open Group Certified: TOGAF® 9 Foundation",
+         "issuer": "The Open Group",
+         "issued": "May 2024"
+        },
+        {
+         "title": "Enterprise Design Thinking Practitioner",
+         "issuer": "IBM",
+         "issued": "Jan 2021"
+        },
+        {
+         "title": "Certified Lean Specialist",
+         "issuer": "Advanced Innovation Group Pro Excellence (AIGPE)",
+         "issued": "Jun 2020"
+        },
+        {
+         "title": "Robotic Process Automation - Business Analyst Diploma",
+         "issuer": "UiPath",
+         "issued": "Dec 2019"
+        },
+        {
+         "title": "Business Analysis Foundation Certificate",
+         "issuer": "BCS, The Chartered Institute for IT",
+         "issued": "Oct 2015"
+        },
+        {
+         "title": "Professional Consulting (QCF), Level 7 ",
+         "issuer": "Chartered Management Institute",
+         "issued": "May 2015"
+        },
+        {
+         "title": "Certified SAFe® 5 Practitioner",
+         "issuer": "Scaled Agile, Inc.",
+         "issued": "Jan 2021 · Expired Dec 2021"
+        },
+        {
+         "title": "Smart Cities – Management of Smart Urban Infrastructures",
+         "issuer": "Coursera",
+         "issued": ""
+        }
+       ],
+       "languages": [
+        {
+         "name": "English",
+         "level": ""
+        }
+       ]
+      }
+     },
+     {
+      "name": "Jamal Ali",
+      "location": "Сидней, NSW",
+      "experience": "Gartner и еще 2",
+      "education": "",
+      "url": "https://au.linkedin.com/in/jamalalali",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "Sales VP | APAC Global Business Services | Gartner",
+       "about": "A proven leader with 10+ years’ commercial experience gained across Asia Pacific, Middle East and Africa in both B2B & B2C markets.\n\nPassionate about motivating and coaching staff to exceed their performance goals. I have been highly successful in building top performing teams, developing and coaching talent, growing relationships and driving consistent 30%+ annual revenue growth\n\nExperienced in designing and implementing successful growth strategies in established and new markets. \n",
+       "followers": 4915,
+       "connections": 4952,
+       "verified": true,
+       "location": "Sydney, New South Wales, Australia",
+       "industry": "Information Services",
+       "experience": [
+        {
+         "position": "Vice President Sales - APAC GBS ",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Jul 2024",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Sydney, New South Wales, Australia",
+         "duration": "2 yrs 6 mos"
+        },
+        {
+         "position": "Snr Sales Manager - APAC Global Business Sales",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Apr 2021",
+         "end": "Jun 2024",
+         "type": "Full-time",
+         "location": "Sydney, New South Wales, Australia",
+         "duration": "3 yrs 3 mos"
+        },
+        {
+         "position": "Regional Vice President - APAC & Emerging Markets",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Oct 2019",
+         "end": "Mar 2021",
+         "type": "Full-time",
+         "location": "Sydney, New South Wales, Australia",
+         "duration": "1 yr 6 mos"
+        },
+        {
+         "position": "Area Vice President - Emerging Markets CAS",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Apr 2018",
+         "end": "Sep 2019",
+         "type": "",
+         "location": "Dubai, United Arab Emirates",
+         "duration": "1 yr 6 mos"
+        },
+        {
+         "position": "Area Manager - Middle East & Africa (MEA)",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Apr 2016",
+         "end": "Mar 2018",
+         "type": "",
+         "location": "United Arab Emirates",
+         "duration": "2 yrs"
+        },
+        {
+         "position": "Team Leader - Gartner Conference -  Middle East",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Oct 2015",
+         "end": "Mar 2016",
+         "type": "",
+         "location": "United Arab Emirates",
+         "duration": "6 mos"
+        },
+        {
+         "position": "Account Manager Global Events",
+         "company": "Gartner",
+         "company_url": "https://www.linkedin.com/company/gartner/",
+         "start": "Nov 2013",
+         "end": "Sep 2015",
+         "type": "",
+         "location": "New South Wales, Australia",
+         "duration": "1 yr 11 mos"
+        },
+        {
+         "position": "Account Manager - Employee Banking",
+         "company": "Commonwealth Bank",
+         "company_url": "https://www.linkedin.com/company/commonwealthbank/",
+         "start": "Sep 2012",
+         "end": "Dec 2012",
+         "type": "",
+         "location": "",
+         "duration": "4 mos"
+        },
+        {
+         "position": "Account Manager - Personal Lending",
+         "company": "Commonwealth Bank",
+         "company_url": "https://www.linkedin.com/company/commonwealthbank/",
+         "start": "Nov 2011",
+         "end": "Sep 2012",
+         "type": "",
+         "location": "",
+         "duration": "11 mos"
+        },
+        {
+         "position": "Business Development Executive",
+         "company": "Australian Business Academy",
+         "company_url": "https://www.linkedin.com/school/australian-business-academy/",
+         "start": "Oct 2009",
+         "end": "Sep 2011",
+         "type": "",
+         "location": "",
+         "duration": "2 yrs"
+        }
+       ],
+       "education": [],
+       "skills": [
+        "Business Development",
+        "CRM",
+        "Training",
+        "Management",
+        "Leadership",
+        "Solution Selling",
+        "Coaching",
+        "Sales",
+        "Call Centers",
+        "Consulting",
+        "Recruiting",
+        "Customer Service",
+        "Strategy",
+        "Team Leadership",
+        "IT Strategy",
+        "Business Analysis",
+        "Business Process Improvement",
+        "Business Intelligence",
+        "Customer Relationship Management (CRM)",
+        "Team Management"
+       ],
+       "certifications": [],
+       "languages": [
+        {
+         "name": "Arabic",
+         "level": "Limited working proficiency"
+        },
+        {
+         "name": "English",
+         "level": "Native or bilingual proficiency"
+        }
+       ]
+      }
+     },
+     {
+      "name": "Jamal Ali",
+      "location": "Сидней, NSW",
+      "experience": "KingKong и еще 3",
+      "education": "Всего: 1",
+      "url": "https://au.linkedin.com/in/jamal-ali-a1b702108",
+      "in_country": false,
+      "directory_only": false,
+      "apify": {
+       "headline": "🦍💸 Senior Digital Marketer & Media Buyer | Using AI to Automate Marketing Operations | $7.8B in Sales | Australia’s #1 Fastest-Growing Agency | ClickFunnels Award Winner",
+       "about": "10 years + Experience, created, managed and scaled campaigns with  spend of $10,000,000+ with revenues over $25,000,000+ in social, google & affiliate campaigns. 2 Comma club Click Funnel Award Winner.",
+       "followers": 1241,
+       "connections": 1080,
+       "verified": true,
+       "location": "Sydney, New South Wales, Australia",
+       "industry": "Advertising Services",
+       "experience": [
+        {
+         "position": "Senior Paid Ads Specialist & Media Buyer",
+         "company": "KingKong",
+         "company_url": "https://www.linkedin.com/company/kingkong/",
+         "start": "Jan 2023",
+         "end": "Present",
+         "type": "Full-time",
+         "location": "Melbourne, Victoria, Australia",
+         "duration": "4 yrs"
+        },
+        {
+         "position": "Head of Growth | Co-Founder",
+         "company": "Breathe O'clock",
+         "company_url": "https://www.linkedin.com/company/breathe-oclock/",
+         "start": "Sep 2023",
+         "end": "Nov 2026",
+         "type": "Full-time",
+         "location": "Sydney, New South Wales, Australia",
+         "duration": "3 yrs 3 mos"
+        },
+        {
+         "position": "Co-Founder - Ecommerce & Affiliate Lead",
+         "company": "Additude Performance Marketing",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Additude+Performance+Marketing",
+         "start": "Jan 2018",
+         "end": "May 2019",
+         "type": "",
+         "location": "Singapore",
+         "duration": "1 yr 5 mos"
+        },
+        {
+         "position": "Founder & Director",
+         "company": "Treeco Technologies ",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Treeco+Technologies+",
+         "start": "Jan 2015",
+         "end": "Sep 2018",
+         "type": "",
+         "location": "Singapore",
+         "duration": "3 yrs 9 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Macquarie University",
+         "degree": "Bachelor of Commerce - BCom",
+         "field": "International Business",
+         "start": "2015",
+         "end": "2019"
+        }
+       ],
+       "skills": [
+        "Marketing",
+        "Digital Marketing",
+        "Facebook Marketing",
+        "Public Speaking",
+        "Information Technology",
+        "Teamwork",
+        "Entrepreneurship",
+        "E-commerce",
+        "E-commerce Consulting",
+        "Leadership",
+        "Public Relations",
+        "Start-ups",
+        "Microsoft Office",
+        "Social Media Marketing",
+        "Online Marketing",
+        "Supply Chain Operations",
+        "Management",
+        "Team Building"
+       ],
+       "certifications": [],
+       "languages": [
+        {
+         "name": "English",
+         "level": "Professional working proficiency"
+        },
+        {
+         "name": "Mandarin ",
+         "level": "Limited working proficiency"
+        }
+       ]
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@jvdgg94",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@jvdgg94",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 1,
+    "linkedin_candidates": 5,
+    "linkedin_in_country": 0,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  },
+  {
+   "id": 13,
+   "name": "Augustine Nyongesa",
+   "email": "augustinewanjala057@gmail.com",
+   "city": "ke",
+   "country": "KE",
+   "country_name": "Kenya",
+   "flag": "🇰🇪",
+   "linkedin": {
+    "candidates": [
+     {
+      "name": "Augustine Nyongesa",
+      "location": "Kenya",
+      "experience": "Katilu boys sec school, +4 more",
+      "education": "3 total",
+      "url": "https://ke.linkedin.com/in/augustine-nyongesa-a0ba3687",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "teacher (English & literature in English)",
+       "about": "Skilled in peer counselling and accompaniment. English language teacher looking forward for post graduate studies. Self driven,focussed and God fearing.",
+       "followers": 70,
+       "connections": 70,
+       "verified": false,
+       "location": "Kenya",
+       "industry": "",
+       "experience": [
+        {
+         "position": "Graduate teacher",
+         "company": "Katilu boys sec school",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Katilu+boys+sec+school",
+         "start": "Jun 2017",
+         "end": "Present",
+         "type": "",
+         "location": "Turkana South",
+         "duration": "9 yrs 7 mos"
+        },
+        {
+         "position": "Teacher in English/finance assistant",
+         "company": "societas verbi divini",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=societas+verbi+divini",
+         "start": "Jul 2016",
+         "end": "May 2017",
+         "type": "",
+         "location": "machakos county",
+         "duration": "11 mos"
+        },
+        {
+         "position": "ESL Instructor/ESL tutor",
+         "company": "Divine Word College",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Divine+Word+College",
+         "start": "Feb 2016",
+         "end": "Jul 2016",
+         "type": "",
+         "location": "Epworth, Iowa USA",
+         "duration": "6 mos"
+        },
+        {
+         "position": "Teacher",
+         "company": "Divine Word boys High School",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=Divine+Word+boys+High+School",
+         "start": "Feb 2015",
+         "end": "Feb 2016",
+         "type": "",
+         "location": "Nairobi-Kenya",
+         "duration": "1 yr 1 mo"
+        },
+        {
+         "position": "Teacher ( Eng/Lit)",
+         "company": "St Anne's girls high school-Lioki, Kiambu",
+         "company_url": "https://www.linkedin.com/search/results/all/?keywords=St+Anne%27s+girls+high+school-Lioki%2C+Kiambu",
+         "start": "Oct 2015",
+         "end": "Dec 2015",
+         "type": "",
+         "location": "",
+         "duration": "3 mos"
+        }
+       ],
+       "education": [
+        {
+         "school": "Divine Word College-Epworth, Iowa USA",
+         "degree": "auditing student",
+         "field": "Intercultural/Multicultural and Diversity Studies",
+         "start": "2016",
+         "end": "2016"
+        },
+        {
+         "school": "The Catholic University of Eastern Africa",
+         "degree": "Bachelor of Education (BEd)",
+         "field": "English and literature in English",
+         "start": "2012",
+         "end": "2015"
+        },
+        {
+         "school": "Tangaza college",
+         "degree": "certificate",
+         "field": "spirituality",
+         "start": "2009",
+         "end": "2010"
+        }
+       ],
+       "skills": [
+        "Teaching",
+        "peer couselling",
+        "Research",
+        "KCSE Examiner"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "AUGUSTINE NYONGESA",
+      "location": "Kenya",
+      "experience": "",
+      "education": "",
+      "url": "https://ke.linkedin.com/in/augustine-nyongesa-6a3362174",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 0,
+       "connections": 0,
+       "verified": false,
+       "location": "Kenya",
+       "industry": "",
+       "experience": [],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Augustine Nyongesa",
+      "location": "Kenya",
+      "experience": "",
+      "education": "",
+      "url": "https://ke.linkedin.com/in/augustine-nyongesa-a98b503b",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 1,
+       "connections": 1,
+       "verified": false,
+       "location": "Kenya",
+       "industry": "",
+       "experience": [],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Augustine Nyongesa",
+      "location": "Kenya",
+      "experience": "",
+      "education": "",
+      "url": "https://ke.linkedin.com/in/augustine-nyongesa-0665aa150",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "",
+       "followers": 1,
+       "connections": 1,
+       "verified": false,
+       "location": "Kenya",
+       "industry": "",
+       "experience": [],
+       "education": [],
+       "skills": [],
+       "certifications": [],
+       "languages": []
+      }
+     },
+     {
+      "name": "Augustine Nyongesa",
+      "location": "Nairobi",
+      "experience": "",
+      "education": "1 total",
+      "url": "https://ke.linkedin.com/in/augustine-nyongesa-161556333",
+      "in_country": true,
+      "directory_only": false,
+      "apify": {
+       "headline": "--",
+       "about": "I am a motivated and adaptable individual with strong communication, interpersonal and customer service skills. I value professionalism, teamwork and continuous growth. I enjoy working with people, taking on new challenges and learning new skills. I am committed to delivering quality work, contributing positively to teams and making the most of professional opportunities.",
+       "followers": 1,
+       "connections": 1,
+       "verified": false,
+       "location": "Nairobi, Nairobi County, Kenya",
+       "industry": "Hospitals and Health Care",
+       "experience": [],
+       "education": [
+        {
+         "school": "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
+         "degree": "Degree public health",
+         "field": "Environmental Science",
+         "start": "2023",
+         "end": "2026"
+        },
+        {
+         "school": "Jomo Kenyatta University of Agriculture and Technology (JKUAT)",
+         "degree": "Bachelor's Degree",
+         "field": "Public Health",
+         "start": "",
+         "end": ""
+        }
+       ],
+       "skills": [
+        "Teamwork",
+        "Communication",
+        "Customer Service",
+        "Public Health",
+        "Client Relations",
+        "Time Management",
+        "Easily Adaptable"
+       ],
+       "certifications": [],
+       "languages": []
+      }
+     }
+    ],
+    "errors": []
+   },
+   "instagram": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@augustinewanjala057",
+      "error": "Profile isn't available"
+     }
+    ],
+    "profile": null
+   },
+   "twitter": {
+    "status": "not_found",
+    "tried": [
+     {
+      "handle": "@augustinewanjala057",
+      "error": "This account doesn't exist"
+     }
+    ],
+    "profile": null
+   },
+   "facebook": {
+    "status": "no_data",
+    "tried": [],
+    "profile": null
+   },
+   "summary": {
+    "platforms_found": 1,
+    "linkedin_candidates": 5,
+    "linkedin_in_country": 5,
+    "max_followers": 0,
+    "flags": {
+     "linkedin": true,
+     "instagram": false,
+     "twitter": false,
+     "facebook": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client Social Profiler</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">CS</div>
+        <div>
+          <h1>Client Social Profiler</h1>
+          <p class="sub">LinkedIn &middot; Instagram &middot; X / Twitter &middot; Facebook &mdash; Bright Data scrapes</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button class="navlink scan-btn" id="scan-btn" type="button">+ Scan lead</button>
+        <a class="navlink" href="index.html">← 5,000 clients</a>
+        <input id="search" type="search" placeholder="Search name, email, handle, company..." autocomplete="off">
+      </div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+
+    <section class="filters">
+      <div class="chips" id="chips"></div>
+      <div class="controls">
+        <label>Country <select id="country"></select></label>
+        <label>Sort
+          <select id="sort">
+            <option value="id">Client #</option>
+            <option value="name">Name</option>
+            <option value="platforms">Most matches</option>
+            <option value="followers">Followers</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <p class="result-note" id="result-note"></p>
+    <main id="grid" class="grid"></main>
+    <div id="more" class="more"></div>
+    <footer class="foot" id="foot"></footer>
+  </div>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="scan-modal" class="modal" hidden></div>
+  <script>window.API_URL = "data/clients.json";</script>
+  <script src="static/app.js"></script>
+</body>
+</html>
